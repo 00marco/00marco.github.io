@@ -7,6 +7,10 @@
 
 The landing page should present LivingNotes as a design experiment and research proposal, not as a product that has already proved its effects.
 
+It must work as three things at once: a story, a research proposal, and a landing page. The story gives the sections a natural sequence; the proposal exposes the questions being tested; the landing page makes clear what the app is good at, why its features exist, and what the visitor can buy.
+
+The narrative should not be a founder diary or a chronology of development. It should be the story of the product's reasoning: begin with a recognizable constraint, introduce the app's response, then show how each new feature follows from the limitation created by the previous decision.
+
 The page should explain a chain of problems, design decisions, and hypotheses:
 
 1. A person may want to preserve continuity across 10, 20, or 50 topics while actively working on only a few at a time.
@@ -293,6 +297,14 @@ LivingNotes should own the middle: more intentional than a raw notes list and mu
 
 ## Copy rules
 
+- Make the page read as one continuous story rather than a collection of independent feature blocks. Each section should pick up the consequence or unresolved question from the section before it.
+- Use a sequence of questions and follow-up questions as the narrative spine. A heading may ask “How can we…?” and the next may challenge its answer with “But doesn’t that…?” or “Then how do we…?”
+- Put the answer in the smaller body copy beneath each question. Headings should create curiosity and progression rather than trying to contain both the problem and its explanation.
+- Make each answer naturally produce the next question: a solution introduces a constraint, the constraint prompts another question, and the following section tests a response.
+- Vary the question forms so the sequence feels conversational rather than mechanical. Do not begin every heading with the same word or force “but” into every transition.
+- Explain both what the app is good at and why each major feature exists. Feature descriptions should function as steps in the research argument, not as a disconnected inventory.
+- Preserve all three jobs of the page: tell a coherent story, state an honest proposal, and sell a concrete notes app.
+- Do not use eyebrow labels, subtitles, or small pre-heading text above section titles. Let the title begin each section.
 - Keep every section heading to approximately five words or fewer. Exceed this only when clarity would otherwise suffer.
 - Use no more than two body paragraphs per section.
 - Use no more than two sentences per paragraph. Prefer one sentence when it carries the idea cleanly.
