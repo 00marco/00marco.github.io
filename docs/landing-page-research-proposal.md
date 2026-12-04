@@ -35,7 +35,7 @@ The research framing should create honesty and curiosity, not importance or cere
 
 Prefer:
 
-- “I’m trying a different approach.”
+- “This app takes a different approach.”
 - “Here is the idea.”
 - “It might be useful if you keep many things in motion.”
 - “If you’re curious, it’s $10 for a lifetime license.”
@@ -69,13 +69,17 @@ Explore a form of personal knowledge management for a life-sized collection: mor
 
 The central problem is continuity. A subject should be able to leave the foreground without forcing the person to begin from zero when they return.
 
-The durable question is:
+The durable research question is:
 
-> Can a simple notebook preserve the thread of dozens of subjects while attention moves between them?
+> Can we design a simple, affordable system for keeping track of 10, 20, or 50 parts of life at once—without asking people to construct and maintain a full knowledge-management system, or depending on costly computation to make sense of their own writing for them?
+
+This question expresses the intended territory, but it should rarely appear this literally in public copy. The landing page should distribute the idea across varied, natural language: keeping many things in view, returning without starting over, getting useful structure without maintaining a system, and letting the person—not an expensive layer of infrastructure—remain responsible for understanding the material.
+
+The contrast is with two kinds of overhead: the human work of building and administering an elaborate workspace, and the operational cost of software that must continually process a person's notes. LivingNotes should present a smaller third option without repeatedly naming competitors, attacking other approaches, or turning technical restraint into an ideological slogan.
 
 The project also has a commercial research goal:
 
-> Can a personal knowledge-management app be commercially viable without subscriptions, advertising, AI services, or dependence on a company-run cloud?
+> Can a focused knowledge-management app remain commercially viable at a low one-time price when both the product and its operating costs are deliberately kept modest?
 
 LivingNotes should test whether a focused product—a little more structured than a raw notes app, but still technically modest—can support its own continued development through a simple lifetime license.
 
@@ -294,9 +298,12 @@ LivingNotes should own the middle: more intentional than a raw notes list and mu
 - Do not claim that Decay improves memory, retention, learning, understanding, or productivity.
 - Do not imply that every topic must remain active or that every changed note must be repaired.
 - Explain each mechanic as a response to a preceding design problem.
-- Keep the first-person origin visible without making the entire page read like a diary.
+- Lead with what the app does and the problem it addresses. Keep first-person founder language occasional and secondary; the page should not read like a diary or a chronological account of the design journey.
 - Describe offline use accurately: writing and revisiting work without an internet connection; iCloud synchronization occurs when connectivity is available.
-- Present “no AI” as technical modesty and user autonomy, not as a broad attack on AI.
+- Imply the alternative to compute-intensive assistance through product facts: understandable mechanics, modest operating costs, privacy, and the user's own judgment. Mention AI only when clarity requires it, not as a repeated headline or slogan.
+- Keep the underlying research claim subtle. Do not repeatedly say “full system,” “expensive compute,” “10, 20, or 50 things,” or reuse one contrast formula across sections.
+- Vary the language used to express the thesis. Rotate naturally among “topics,” “parts of life,” “ongoing interests,” “things in motion,” “subjects to return to,” “built-in structure,” and “less system maintenance,” according to context.
+- Make each section advance a different part of the proposal rather than restating the same positioning in new words.
 - Present the one-time purchase as a consequence of modest infrastructure, not as a temporary promotion.
 - Treat commercial viability as one of the questions being tested, not as an established business result.
 - Make clear that the $10 purchase provides a product license as well as support for the experiment; it is not a donation.
