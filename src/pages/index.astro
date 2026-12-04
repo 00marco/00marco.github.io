@@ -1,10 +1,9 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PlantMark from "../components/PlantMark.astro";
-import { SITE_ASSETS } from "../config";
 
-const title = "LivingNotes | Big topics take time";
-const description = "Some subjects need more than one sitting to make sense. LivingNotes helps you keep track of the pieces as you return to them.";
+const title = "LivingNotes | Notes for things you come back to";
+const description = "A small notes experiment for subjects you put down and pick up again. Works offline, needs no AI, and is planned as a $10 lifetime purchase.";
 
 const collectionNames = [
   "Ideas", "Reading Notes", "Drafts", "Questions", "Research", "Recipes",
@@ -95,7 +94,7 @@ const plantFieldNames = Array.from(
       <span class="brand-mark"><PlantMark size={32} /></span>
       <span>LivingNotes</span>
     </a>
-    <a class="header-link" href="#inside">Inside the app</a>
+    <a class="header-link" href="#idea">The idea</a>
   </header>
 
   <main id="top">
@@ -103,104 +102,88 @@ const plantFieldNames = Array.from(
       <div class="halo halo-one" aria-hidden="true"></div>
       <div class="halo halo-two" aria-hidden="true"></div>
       <div class="hero-copy reveal">
-        <h1 id="hero-title">Big topics<br /><span>take time</span></h1>
-        <p class="lede">Saving notes helps. But with so many things competing for your attention, it’s easy to get lost in it all.</p>
-        <p class="lede hero-answer">LivingNotes helps you find your way back.</p>
+        <h1 id="hero-title">Notes for things<br /><span>you come back to</span></h1>
+        <p class="lede">I made LivingNotes for subjects that take more than one sitting—and for people with more of those subjects than they can think about at once.</p>
+        <p class="lede hero-answer">A little more structure than raw notes. A lot less than a personal knowledge system.</p>
         <div class="hero-actions">
-          <p class="launch-badge"><small>In development</small>Coming soon</p>
+          <p class="launch-badge"><small>Coming soon · lifetime license</small>$10 once</p>
         </div>
       </div>
     </section>
 
-    <section class="incubation decay-story" aria-label="How Decay works">
+    <section class="incubation decay-story" aria-label="The LivingNotes idea">
       <div class="shell incubation-inner">
-        <article class="feature-chapter decay-intro-section" id="inside" aria-labelledby="decay-title">
+        <article class="feature-chapter attention-section" id="idea" aria-labelledby="attention-title">
           <div class="decay-story-copy">
-            <h2 id="decay-title">
-              <span>Introducing </span><span class="decay-word" aria-label="Decay">
-                <span class="decay-letter" data-decay-letter>D</span>
-                <span class="decay-letter" data-decay-letter>e</span>
-                <span class="decay-letter" data-decay-letter>c</span>
-                <span class="decay-letter" data-decay-letter>a</span>
-                <span class="decay-letter" data-decay-letter>y</span>
-              </span>
-            </h2>
-            <p>It’s easy to ignore saved notes you’ve already read.</p>
-            <p>To jog your memory, Decay does something every few days: it makes a few characters look corrupted without changing the writing underneath.</p>
-            <p class="decay-choice">Repair it, rewrite it, read it again, or decide it no longer needs your attention.</p>
+            <p class="story-kicker">The starting point</p>
+            <h2 id="attention-title">I wanted to write things down without building a system</h2>
+            <p>One subject is easy. Ten is manageable. Twenty or fifty gets strange.</p>
+            <p>They are not all active at once. You work on one, leave it, think about something else, then eventually come back.</p>
+            <p>So I tried giving every subject a stable place. Sections hold plants, plants hold notes, and the garden slowly becomes a map you recognize.</p>
           </div>
-
-          <figure class="motion-demo ipad-decay-demo" data-motion-demo>
-            <div class="feature-ipad ipad-recording-frame">
-              <div class="motion-demo-frame ipad-recording-screen">
-                <img
-                  src={SITE_ASSETS.decayTabletAnimation.poster}
-                  data-motion-image
-                  data-animated-src={SITE_ASSETS.decayTabletAnimation.src}
-                  data-poster-src={SITE_ASSETS.decayTabletAnimation.poster}
-                  alt={SITE_ASSETS.decayTabletAnimation.alt}
-                  width={SITE_ASSETS.decayTabletAnimation.width}
-                  height={SITE_ASSETS.decayTabletAnimation.height}
-                  loading="lazy"
-                />
-                <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="true" aria-label="Play iPad Decay animation">
-                  <span aria-hidden="true" data-motion-icon>▶</span>
-                </button>
-              </div>
+          <figure class="research-placeholder placeholder-wide">
+            <div class="research-placeholder-frame" role="img" aria-label="Placeholder for a spatial garden overview">
+              <span class="placeholder-block placeholder-block-large"></span>
+              <span class="placeholder-block"></span>
+              <span class="placeholder-block"></span>
+              <span class="placeholder-block placeholder-block-tall"></span>
             </div>
-            <figcaption>Decay doesn’t actually damage your note; it just gets you to look.</figcaption>
+            <figcaption>Future visual: subjects staying in familiar places.</figcaption>
+          </figure>
+        </article>
+
+        <article class="feature-chapter decay-intro-section" aria-labelledby="visible-time-title">
+          <div class="decay-story-copy">
+            <p class="story-kicker">A visible sense of time</p>
+            <h2 id="visible-time-title">If nothing moves, how do you show what has been quiet?</h2>
+            <p>A normal notes list puts recent things at the top. A stable garden cannot do that without losing the map.</p>
+            <p>LivingNotes uses plants instead. They grow as notes accumulate, and their appearance changes when their notes have been sitting for a while.</p>
+            <p class="decay-choice">It is not an alarm. It is just a quiet way to notice where your attention has been going.</p>
+          </div>
+          <figure class="research-placeholder placeholder-wide">
+            <div class="research-placeholder-frame placeholder-light" role="img" aria-label="Placeholder for changing plant states">
+              <span class="placeholder-circle"></span>
+              <span class="placeholder-circle placeholder-circle-muted"></span>
+              <span class="placeholder-circle placeholder-circle-faded"></span>
+            </div>
+            <figcaption>Future visual: plants making quiet and activity visible.</figcaption>
           </figure>
         </article>
 
         <article class="feature-chapter repair-section" aria-labelledby="repair-title">
           <div class="decay-story-copy">
-            <h2 id="repair-title">How does it work?</h2>
-            <p>Fixing Decay is easy. Press and hold a changed character and wait.</p>
-            <p>No quiz. No review session. Just a simple fidget-toy mechanic that eases you back into an old note.</p>
-            <p>From there, it’s up to you. You know what your notes mean and what they still need better than anyone else.</p>
+            <p class="story-kicker">A small reason to look again</p>
+            <h2 id="repair-title">Then I added Decay</h2>
+            <p>Every so often, a few characters in an older note begin to look different. The writing underneath stays safe.</p>
+            <p>Press and hold a changed character to repair it. No quiz, review schedule, streak, or overdue task.</p>
+            <p>Maybe you read the note again. Maybe you rewrite something. Maybe you decide it no longer matters. I’m still finding out whether this is genuinely useful.</p>
           </div>
-
-          <figure class="single-decay-demo" aria-label="An iPhone demonstrating press-and-hold Decay repair">
-            <div class="hold-animation">
-              <img class="hold-phone" src={SITE_ASSETS.decayWorkflow[1].src} alt={SITE_ASSETS.decayWorkflow[1].alt} width={SITE_ASSETS.decayWorkflow[1].width} height={SITE_ASSETS.decayWorkflow[1].height} loading="lazy" />
-              <img class="hold-repaired" src={SITE_ASSETS.decayWorkflow[2].src} alt="" width={SITE_ASSETS.decayWorkflow[2].width} height={SITE_ASSETS.decayWorkflow[2].height} loading="lazy" aria-hidden="true" />
-              <svg class="hold-progress" viewBox="0 0 1179 2556" preserveAspectRatio="none" aria-hidden="true">
-                <rect pathLength="1" x="117" y="380" width="944" height="1967" rx="60" />
-              </svg>
-              <img class="hold-hand" src="/images/pointing-hand.png" alt="" width="512" height="512" loading="lazy" aria-hidden="true" />
+          <figure class="research-placeholder placeholder-phone">
+            <div class="research-placeholder-frame placeholder-dark" role="img" aria-label="Placeholder for repairing a decayed note">
+              <span class="placeholder-line"></span>
+              <span class="placeholder-line placeholder-line-short"></span>
+              <span class="placeholder-line placeholder-line-accent"></span>
+              <span class="placeholder-line"></span>
             </div>
-            <figcaption>It might even be a nice alternative to scrolling.</figcaption>
+            <figcaption>Future visual: press, hold, and repair.</figcaption>
           </figure>
         </article>
 
-        <article class="feature-chapter attention-section" aria-labelledby="attention-title">
+        <article class="feature-chapter coexistence-section" aria-labelledby="coexistence-title">
           <div class="decay-story-copy">
-            <h2 id="attention-title">Designed for Large Collections</h2>
-            <p>Working through several big topics naturally creates a large collection. How do you keep it manageable as it grows?</p>
-            <p>There are plenty of ways to approach that problem. LivingNotes builds its entire system around one familiar metaphor: gardening.</p>
-            <p>Sections organize plants, plants hold related notes, and their changing appearance shows at a glance which topics receive your attention—and which ones you haven’t revisited in a while.</p>
+            <p class="story-kicker">A deliberately narrow tool</p>
+            <h2 id="coexistence-title">You do not have to move everything here</h2>
+            <p>Apple Notes is already good at quick capture, lists, scans, links, and everyday information. Other tools may already handle parts of your life perfectly well.</p>
+            <p>LivingNotes is for a narrower kind of writing: subjects you expect to put down and pick up again.</p>
+            <p>Keep the system you like. Use LivingNotes for the things you do not want to restart.</p>
           </div>
-
-          <figure class="motion-demo mac-decay-demo" data-motion-demo>
-            <div class="feature-mac mac-recording-frame">
-              <div class="macbook-screen motion-demo-frame mac-recording-screen">
-                <img
-                  src={SITE_ASSETS.decayGardenAnimation.poster}
-                  data-motion-image
-                  data-animated-src={SITE_ASSETS.decayGardenAnimation.src}
-                  data-poster-src={SITE_ASSETS.decayGardenAnimation.poster}
-                  alt={SITE_ASSETS.decayGardenAnimation.alt}
-                  width={SITE_ASSETS.decayGardenAnimation.width}
-                  height={SITE_ASSETS.decayGardenAnimation.height}
-                  loading="lazy"
-                />
-                <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="true" aria-label="Play plant yellowing animation">
-                  <span aria-hidden="true" data-motion-icon>▶</span>
-                </button>
-              </div>
-              <span class="macbook-base" aria-hidden="true"></span>
+          <figure class="research-placeholder placeholder-wide">
+            <div class="research-placeholder-frame placeholder-sage" role="img" aria-label="Placeholder for LivingNotes alongside an existing notes app">
+              <span class="placeholder-panel"></span>
+              <span class="placeholder-plus">+</span>
+              <span class="placeholder-panel placeholder-panel-accent"></span>
             </div>
-            <figcaption>Sections contain plants. Plants contain notes.</figcaption>
+            <figcaption>Future visual: a focused companion, not a forced migration.</figcaption>
           </figure>
         </article>
       </div>
@@ -208,11 +191,12 @@ const plantFieldNames = Array.from(
 
     <section class="product-section shell" aria-labelledby="inside-title">
       <div class="section-heading">
-        <h2 id="inside-title">Deliberately simple</h2>
-        <p class="section-description">LivingNotes doesn’t need to analyze your writing or store it on our servers. Your notes stay on your Apple devices and in your private iCloud account.</p>
-        <p class="section-description section-description-followup">This means we can afford to offer LivingNotes as a one-time purchase.</p>
+        <p class="story-kicker">A small experiment</p>
+        <h2 id="inside-title">It’s $10</h2>
+        <p class="section-description">LivingNotes works offline, needs no AI, and keeps your notes on your Apple devices and in your private iCloud account.</p>
+        <p class="section-description section-description-followup">I think the idea has potential. I also know it is still experimental. If it sounds useful—or simply interesting—you’ll be able to try it for $10 and keep the app.</p>
         <p class="footer-smile">:D</p>
-        <p class="launch-badge launch-badge-light"><small>In development</small>Coming soon</p>
+        <p class="launch-badge launch-badge-light"><small>Coming soon · lifetime license</small>$10 once</p>
       </div>
 
       <div class="plant-field-window" role="img" aria-label="An expansive grid of LivingNotes plants continuing beyond the visible area">
@@ -2619,23 +2603,31 @@ const plantFieldNames = Array.from(
   }
 
   .decay-intro-section {
-    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+    grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
     color: #fff;
     background: #c75c1a;
     box-shadow: 0 0 0 100vmax #c75c1a;
     clip-path: inset(0 -100vmax);
   }
 
-  .decay-intro-section .motion-demo,
   .attention-section .motion-demo {
     order: 1;
   }
 
-  .decay-intro-section .decay-story-copy,
   .attention-section .decay-story-copy {
     order: 2;
     margin-left: auto;
     text-align: right;
+  }
+
+  .decay-intro-section .decay-story-copy {
+    order: 1;
+    margin-right: auto;
+    text-align: left;
+  }
+
+  .decay-intro-section .motion-demo {
+    order: 2;
   }
 
   .decay-intro-section .decay-story-copy h2,
@@ -2824,11 +2816,15 @@ const plantFieldNames = Array.from(
   }
 
   .repair-section .decay-story-copy {
-    order: 1;
+    order: 2;
+    margin-left: auto;
+    text-align: right;
   }
 
-  .repair-section .single-decay-demo {
-    order: 2;
+  .repair-section .iphone-repair-demo {
+    order: 1;
+    width: min(300px, 100%);
+    justify-self: center;
   }
 
   .repair-section .decay-story-copy h2 {
@@ -2845,6 +2841,31 @@ const plantFieldNames = Array.from(
 
   .repair-section .single-decay-demo .hold-animation {
     width: min(270px, 66vw);
+  }
+
+  .iphone-recording-frame {
+    aspect-ratio: 1206 / 2622;
+    overflow: hidden;
+    background: #050606;
+    border: 6px solid #050606;
+    border-radius: 34px;
+    box-shadow: 0 26px 42px rgba(0, 0, 0, 0.28);
+  }
+
+  .iphone-recording-frame > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .iphone-repair-demo figcaption {
+    max-width: 320px;
+    margin: 18px auto 0;
+    color: rgba(255, 255, 255, 0.58);
+    font-size: 0.9rem;
+    font-style: italic;
+    line-height: 1.45;
+    text-align: center;
   }
 
   @media (max-width: 900px) {
@@ -2865,6 +2886,7 @@ const plantFieldNames = Array.from(
     .motion-demo,
     .decay-intro-section .motion-demo,
     .attention-section .motion-demo,
+    .repair-section .iphone-repair-demo,
     .single-decay-demo {
       order: 2;
       width: min(760px, 100%);
@@ -2880,6 +2902,8 @@ const plantFieldNames = Array.from(
 
     .repair-section .decay-story-copy {
       order: 1;
+      margin-inline: auto;
+      text-align: center;
     }
 
     .decay-intro-section .decay-choice {
@@ -2943,6 +2967,213 @@ const plantFieldNames = Array.from(
 
     .repair-section .hold-repaired {
       opacity: 0;
+    }
+  }
+
+  /* Copy-study placeholders: intentionally asset-free until final art is chosen. */
+  .story-kicker {
+    margin: 0 0 18px !important;
+    color: #7b847d;
+    font-size: 0.72rem !important;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .decay-intro-section .story-kicker,
+  .repair-section .story-kicker {
+    color: rgba(255, 255, 255, 0.68);
+  }
+
+  .research-placeholder {
+    min-width: 0;
+    margin: 0;
+  }
+
+  .research-placeholder-frame {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 82px;
+    gap: 14px;
+    min-height: 410px;
+    align-content: center;
+    padding: clamp(24px, 5vw, 54px);
+    background: #dfe4dc;
+    border: 1px solid rgba(44, 53, 47, 0.16);
+    border-radius: 28px;
+    box-shadow: 0 24px 58px rgba(40, 48, 42, 0.12);
+  }
+
+  .research-placeholder figcaption {
+    margin: 16px 4px 0;
+    color: #737b75;
+    font-size: 0.88rem;
+    font-style: italic;
+    line-height: 1.45;
+    text-align: center;
+  }
+
+  .placeholder-block {
+    display: block;
+    background: rgba(72, 93, 73, 0.2);
+    border: 1px solid rgba(72, 93, 73, 0.18);
+    border-radius: 18px;
+  }
+
+  .placeholder-block-large {
+    grid-column: span 2;
+  }
+
+  .placeholder-block-tall {
+    grid-column: span 2;
+  }
+
+  .placeholder-light {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: clamp(18px, 4vw, 42px);
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.24);
+    box-shadow: 0 28px 58px rgba(65, 24, 4, 0.2);
+  }
+
+  .placeholder-circle {
+    display: block;
+    width: clamp(72px, 11vw, 126px);
+    aspect-ratio: 1;
+    background: rgba(255, 255, 255, 0.78);
+    border-radius: 50% 50% 42% 42%;
+  }
+
+  .placeholder-circle-muted {
+    height: auto;
+    opacity: 0.58;
+    transform: scale(0.86);
+    transform-origin: bottom;
+  }
+
+  .placeholder-circle-faded {
+    opacity: 0.28;
+    transform: scale(0.72);
+    transform-origin: bottom;
+  }
+
+  .decay-intro-section .research-placeholder figcaption,
+  .repair-section .research-placeholder figcaption {
+    color: rgba(255, 255, 255, 0.62);
+  }
+
+  .placeholder-phone {
+    width: min(300px, 100%);
+    justify-self: center;
+  }
+
+  .placeholder-phone .research-placeholder-frame {
+    display: flex;
+    min-height: 530px;
+    flex-direction: column;
+    justify-content: center;
+    padding: 34px 26px;
+    background: #101214;
+    border: 6px solid #050606;
+    border-radius: 34px;
+    box-shadow: 0 26px 42px rgba(0, 0, 0, 0.28);
+  }
+
+  .placeholder-line {
+    display: block;
+    width: 100%;
+    height: 14px;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+  }
+
+  .placeholder-line-short {
+    width: 68%;
+  }
+
+  .placeholder-line-accent {
+    width: 84%;
+    background: #e3bc4d;
+  }
+
+  .coexistence-section {
+    grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+    color: #263028;
+    background: #dfe4dc;
+    box-shadow: 0 0 0 100vmax #dfe4dc;
+    clip-path: inset(0 -100vmax);
+  }
+
+  .coexistence-section .decay-story-copy {
+    margin-right: auto;
+  }
+
+  .coexistence-section .decay-story-copy > p:not(.story-kicker) {
+    color: #59645b;
+  }
+
+  .placeholder-sage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(14px, 3vw, 28px);
+    background: rgba(255, 255, 255, 0.36);
+  }
+
+  .placeholder-panel {
+    display: block;
+    width: min(170px, 38%);
+    aspect-ratio: 0.78;
+    background: rgba(55, 66, 57, 0.12);
+    border: 1px solid rgba(55, 66, 57, 0.18);
+    border-radius: 22px;
+  }
+
+  .placeholder-panel-accent {
+    background: rgba(94, 121, 96, 0.28);
+  }
+
+  .placeholder-plus {
+    color: #728074;
+    font-family: var(--serif);
+    font-size: clamp(2rem, 4vw, 3.5rem);
+  }
+
+  @media (max-width: 900px) {
+    .coexistence-section {
+      grid-template-columns: 1fr;
+    }
+
+    .decay-story .research-placeholder,
+    .repair-section .research-placeholder {
+      order: 2;
+      width: min(760px, 100%);
+      margin-inline: auto;
+    }
+
+    .decay-story .decay-story-copy,
+    .repair-section .decay-story-copy,
+    .coexistence-section .decay-story-copy {
+      order: 1;
+      margin-inline: auto;
+      text-align: center;
+    }
+  }
+
+  @media (max-width: 680px) {
+    .research-placeholder-frame {
+      min-height: 310px;
+      grid-auto-rows: 58px;
+      gap: 10px;
+      padding: 24px;
+      border-radius: 20px;
+    }
+
+    .placeholder-phone .research-placeholder-frame {
+      min-height: 440px;
+      border-radius: 30px;
     }
   }
 </style>

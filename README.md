@@ -2,7 +2,9 @@
 
 The static marketing site for LivingNotes, built with [Astro](https://astro.build/) and deployed to [00marco.github.io](https://00marco.github.io/) through GitHub Pages.
 
-Product and design decisions should follow the founder guidance in [LivingNotes product principles](docs/product-principles.md).
+Product and design decisions should follow the founder guidance in [LivingNotes product principles](docs/product-principles.md). The current homepage rewrite direction is documented in [Landing page: research-proposal direction](docs/landing-page-research-proposal.md).
+
+Homepage copy iterations are archived in [`docs/copy-versions/`](docs/copy-versions/README.md) so previous directions remain available while the live page evolves.
 
 ## TODO
 

@@ -45,6 +45,13 @@ export const SITE_ASSETS = {
     height: 746,
     alt: "LivingNotes showing three full sections of plants changing color outward from the center before reversing back to green",
   },
+  decayRepairAnimation: {
+    src: "/images/livingnotes-decay-repair-iphone.gif",
+    poster: "/images/livingnotes-decay-repair-iphone-poster.png",
+    width: 420,
+    height: 913,
+    alt: "LivingNotes on iPhone showing several decayed characters being repaired while a yellow plant gradually becomes greener",
+  },
   decayWorkflow: [
     {
       src: "/images/livingnotes-garden-iphone.png",
