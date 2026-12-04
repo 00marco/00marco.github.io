@@ -13,49 +13,41 @@ Its modest scope and lightweight infrastructure make a low one-time price practi
 
 Coming soon. Lifetime license. $10 once.
 
-## Why it can cost $10
+## Why it costs $10
 
-### Useful software does not have to become a monthly service
+### Software without monthly rent
 
-LivingNotes keeps its job deliberately narrow. It does not need a large online service continually processing your writing.
+LivingNotes stays focused and does not need a large online service continually processing your writing.
 
-Your notes live on your Apple devices and in your private iCloud account. Ordinary writing and revisiting work offline.
+Your notes live on your Apple devices and private iCloud account, while ordinary writing and revisiting work offline. The first question is whether modest software can remain useful and sustainable at a modest price.
 
-The research starts here: can modest software with modest operating costs remain useful—and commercially sustainable—at a modest price?
-
-## The larger question
+## The central question
 
 ### How little system is enough?
 
-Keeping one subject going is easy. Keeping dozens in view is where a plain list begins to strain—and where more flexible tools can become systems you also have to maintain.
+Keeping dozens of subjects in view is where a plain list begins to strain—and where flexible tools can become systems you also have to maintain.
 
-LivingNotes is testing a smaller middle ground: more structure than a running list, without asking you to design a workspace around your life.
-
-The aim is continuity: letting an interest leave the foreground without making the next return feel like starting over.
+LivingNotes tests a smaller middle ground: enough structure to let an interest leave the foreground without making the next return feel like starting over.
 
 ## The spatial experiment
 
-### Give everything a place, then let time become visible
+### Give everything a place
 
-Sections hold plants, and plants hold notes. Subjects remain where you put them, allowing the garden to become a map you can recognize.
+Sections hold plants, plants hold notes, and subjects stay where you put them until the garden becomes a familiar map.
 
-Because the map stays still, plants change instead. Their growth and color offer a quiet indication of what has received attention and what has been resting.
+Plants change in growth and color instead of moving around. The question is whether visual change can show recency without rearranging everything you know.
 
-The question is whether visual change can communicate recency without constantly rearranging everything you know.
+## A reason to return
 
-## A small reason to return
+### Old notes ask gently
 
-### Old notes can gently ask for attention
+A few characters in a quiet note gradually change, while the original writing remains safe and a press repairs each character.
 
-Every so often, a few characters in a quiet note begin to look different. The original writing remains safe, and pressing a changed character repairs it.
+There is no quiz, streak, or overdue task. The experiment asks whether this small interaction can keep a collection familiar without becoming another obligation.
 
-There is no quiz, streak, or overdue task. You might reread the thought, revise it, or decide it no longer matters.
+## A focused companion
 
-This is another question being tested: can one small interaction help a collection remain familiar without turning it into another obligation?
-
-## A deliberately narrow tool
-
-### Keep the notes app you already like
+### Keep your notes app
 
 LivingNotes does not need to hold everything. Use it for ongoing interests, long-running questions, and the parts of life that are easy to lose in a chronological list.
 

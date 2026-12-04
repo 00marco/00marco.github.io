@@ -293,6 +293,10 @@ LivingNotes should own the middle: more intentional than a raw notes list and mu
 
 ## Copy rules
 
+- Keep every section heading to approximately five words or fewer. Exceed this only when clarity would otherwise suffer.
+- Use no more than two body paragraphs per section.
+- Use no more than two sentences per paragraph. Prefer one sentence when it carries the idea cleanly.
+- Treat these as compression requirements, not permission to cram several clauses into one difficult sentence; cut secondary ideas before compressing them unnaturally.
 - Use questions, hypotheses, and design rationale instead of outcome claims.
 - Prefer “experiment,” “proposal,” “attempt,” and “question being tested” where appropriate.
 - Do not claim that Decay improves memory, retention, learning, understanding, or productivity.
