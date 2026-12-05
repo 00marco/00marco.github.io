@@ -23,10 +23,11 @@ Lead with the $10 permanent offer, introduce LivingNotes as a notes app with a b
 Explain the method in this order:
 
 1. Introduce the plant as the visual metaphor for a note.
-2. Show Decay as a light, optional interaction for revisiting what you wrote.
-3. Introduce the garden at the collection level, with sections grouping plants into familiar places.
-4. Show how leaf color signals recency at a glance in place of a notification.
-5. Return to the opening question in the closing section and repeat the offer.
+2. Introduce the three examples with “What can we do with that metaphor?”
+3. Show how yellow leaves offer a quiet cue to revisit a note.
+4. Describe optional, hands-on mini-games for revisiting what you wrote. Leave the specific mechanics for people to discover in the app.
+5. Show how a grid and sections give plants familiar places.
+6. Close by asking whether thoughtful design, a consistent metaphor, and a few mini-games are enough to manage personal knowledge. Repeat the offer.
 
 Stack these sections in a single column on desktop and mobile. Use one idea per section so the sequence can also work for listing and social carousels.
 

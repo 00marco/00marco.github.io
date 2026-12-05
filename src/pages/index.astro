@@ -115,44 +115,22 @@ const plantFieldNames = Array.from(
       <div class="shell incubation-inner">
         <article class="feature-chapter paired-concepts-section" id="idea" aria-labelledby="plant-title">
           <div class="decay-story-copy">
-            <h2 id="plant-title">Why a plant?</h2>
-            <p>Every note is a plant. That gives it a place you can recognize, a way to change over time, and something to do when you come back.</p>
+            <h2 id="plant-title">Every note is a plant</h2>
+            <p>In LivingNotes, each note takes the shape of a plant you can recognize and come back to.</p>
           </div>
           <div class="paired-concept-visual paired-system-visual" aria-hidden="true">
             <span></span><span></span><span></span>
           </div>
         </article>
 
-        <article class="feature-chapter paired-concepts-section" aria-labelledby="return-title">
-          <div class="decay-story-copy">
-            <h2 id="return-title">Notes App + Mini-Game</h2>
-            <p>In Decay, a few letters fade from view as a note sits. Tap them back in for a little something to fiddle with while you get back into what you wrote.</p>
-            <p>You can skip the game and read your original note anytime.</p>
-          </div>
-          <div class="paired-concept-visual paired-game-visual" aria-hidden="true">
-            <span></span><span></span><span></span><span></span>
-          </div>
-        </article>
-
-        <article class="feature-chapter decay-intro-section" aria-labelledby="visible-time-title">
-          <div class="decay-story-copy">
-            <h2 id="visible-time-title">Plants make a garden</h2>
-            <p>Group your plants into sections, like beds in a garden. Give a project, a hobby, or anything you keep coming back to a spot of its own.</p>
-          </div>
-          <figure class="research-placeholder placeholder-wide">
-            <div class="research-placeholder-frame placeholder-light" role="img" aria-label="Placeholder for subjects arranged in familiar places">
-              <span class="placeholder-circle"></span>
-              <span class="placeholder-circle placeholder-circle-muted"></span>
-              <span class="placeholder-circle placeholder-circle-faded"></span>
-            </div>
-            <figcaption>Future visual: many subjects remaining in familiar places.</figcaption>
-          </figure>
-        </article>
+        <div class="decay-story-copy metaphor-transition">
+          <h2>What can we do with that metaphor?</h2>
+        </div>
 
         <article class="feature-chapter repair-section" aria-labelledby="repair-title">
           <div class="decay-story-copy">
-            <h2 id="repair-title">Time shows in leaves</h2>
-            <p>Leaf color shows how recently you’ve tended to a note. When you open a section, you can see what’s been sitting awhile without waiting for a notification.</p>
+            <h3 id="repair-title">Living notes need tending</h3>
+            <p>When a note sits for a while, its leaves turn yellow. A glance at your plants shows what you might want to revisit, without a notification.</p>
           </div>
           <figure class="research-placeholder placeholder-phone">
             <div class="research-placeholder-frame placeholder-dark" role="img" aria-label="Placeholder for growth, colored leaves, and plant conditions">
@@ -165,13 +143,38 @@ const plantFieldNames = Array.from(
           </figure>
         </article>
 
+        <article class="feature-chapter paired-concepts-section" aria-labelledby="return-title">
+          <div class="decay-story-copy">
+            <h3 id="return-title">Turn note maintenance into play</h3>
+            <p>We designed mini-games that give you a hands-on way to revisit what you wrote. Discover them as you go, or open your notes and read them anytime.</p>
+          </div>
+          <div class="paired-concept-visual paired-game-visual" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </article>
+
+        <article class="feature-chapter decay-intro-section" aria-labelledby="visible-time-title">
+          <div class="decay-story-copy">
+            <h3 id="visible-time-title">Arrange plants your way</h3>
+            <p>Arrange your plants in a grid and group them into sections, like beds in a garden. When you come back to a project or hobby, its notes are right where you left them.</p>
+          </div>
+          <figure class="research-placeholder placeholder-wide">
+            <div class="research-placeholder-frame placeholder-light" role="img" aria-label="Placeholder for subjects arranged in familiar places">
+              <span class="placeholder-circle"></span>
+              <span class="placeholder-circle placeholder-circle-muted"></span>
+              <span class="placeholder-circle placeholder-circle-faded"></span>
+            </div>
+            <figcaption>Future visual: many subjects remaining in familiar places.</figcaption>
+          </figure>
+        </article>
+
       </div>
     </section>
 
     <section class="product-section shell" aria-labelledby="inside-title">
       <div class="section-heading">
-        <h2 id="inside-title">Back to the experiment</h2>
-        <p class="section-description">Can a place for each note, a little reason to return, and a glance at what’s changed help you keep track of dozens of things? That’s what LivingNotes is trying to find out.</p>
+        <h2 id="inside-title">Could this be enough?</h2>
+        <p class="section-description">Can thoughtful design, a consistent metaphor, and a few mini-games be enough to manage your personal knowledge? That’s what LivingNotes is trying to find out.</p>
         <p class="footer-smile">:D</p>
         <p class="launch-badge launch-badge-light"><small>Coming soon · permanent unlock</small>$10 once</p>
       </div>
@@ -3252,13 +3255,22 @@ const plantFieldNames = Array.from(
     container-type: inline-size;
   }
 
-  #top .decay-story-copy h2,
+  #top .decay-story-copy :is(h2, h3),
   #top .section-heading h2 {
     max-width: 100%;
     font-family: var(--display);
-    font-size: clamp(1.2rem, 6.3cqi, 2.9rem);
+    margin: 0;
+    font-size: clamp(1rem, 5.3cqi, 2.9rem);
     font-weight: 600;
     line-height: 1.08;
     text-wrap: nowrap;
+  }
+
+  #top .metaphor-transition {
+    max-width: none;
+  }
+
+  #top .repair-section .decay-story-copy h3 {
+    color: #fff;
   }
 </style>
