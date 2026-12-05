@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
     "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
-    "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview"
+    "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
+    "hooks:install": "node scripts/install-hooks.mjs",
+    "check:staged": "node scripts/check-repository.mjs --staged",
+    "check:repo": "node scripts/check-repository.mjs --all"
   },
   "dependencies": {
     "astro": "^7.4.0"

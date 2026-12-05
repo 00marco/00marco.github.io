@@ -3,7 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import PlantMark from "../components/PlantMark.astro";
 
 const title = "LivingNotes | A small notes app for $10";
-const description = "An experiment in keeping track of many parts of life without maintaining an elaborate system. Coming soon as a $10 lifetime purchase.";
+const description = "A $10 research proposal: can thoughtful design and a little gamification make large personal collections manageable without complex infrastructure or a subscription?";
 
 const collectionNames = [
   "Ideas", "Reading Notes", "Drafts", "Questions", "Research", "Recipes",
@@ -103,10 +103,10 @@ const plantFieldNames = Array.from(
       <div class="halo halo-two" aria-hidden="true"></div>
       <div class="hero-copy reveal">
         <h1 id="hero-title">A small notes app.<br /><span>$10 for life.</span></h1>
-        <p class="lede">LivingNotes has one focused job: helping you keep track of the many parts of life you expect to return to.</p>
-        <p class="lede hero-answer">Its modest scope and lightweight infrastructure make a low one-time price practical—not a temporary launch discount.</p>
+        <p class="lede">Can thoughtful design and a little gamification make large personal collections manageable—without complex setup, compute-heavy infrastructure, or a subscription?</p>
+        <p class="lede hero-answer">LivingNotes is an attempt to find out.</p>
         <div class="hero-actions">
-          <p class="launch-badge"><small>Coming soon · lifetime license</small>$10 once</p>
+          <p class="launch-badge"><small>Coming soon · permanent unlock</small>$10 once</p>
         </div>
       </div>
     </section>
@@ -115,9 +115,9 @@ const plantFieldNames = Array.from(
       <div class="shell incubation-inner">
         <article class="feature-chapter attention-section" id="idea" aria-labelledby="attention-title">
           <div class="decay-story-copy">
-            <h2 id="attention-title">How can it cost $10?</h2>
-            <p>LivingNotes stays focused and does not need a large online service continually processing your writing.</p>
-            <p>Your notes live on your Apple devices and private iCloud account, while ordinary writing and revisiting work offline. Modest software creates the possibility of a modest, sustainable price.</p>
+            <h2 id="attention-title">One garden, one language</h2>
+            <p>LivingNotes uses a garden as the organizing language for the entire app. Sections become areas of life, plants become subjects, and cards hold the individual things you write down.</p>
+            <p>The metaphor gives many different kinds of information one structure that can be understood at a glance.</p>
           </div>
           <figure class="research-placeholder placeholder-wide">
             <div class="research-placeholder-frame" role="img" aria-label="Placeholder for a spatial garden overview">
@@ -126,56 +126,56 @@ const plantFieldNames = Array.from(
               <span class="placeholder-block"></span>
               <span class="placeholder-block placeholder-block-tall"></span>
             </div>
-            <figcaption>Future visual: a focused app with lightweight infrastructure.</figcaption>
+            <figcaption>Future visual: sections, plants, and cards sharing one visual language.</figcaption>
           </figure>
         </article>
 
         <article class="feature-chapter decay-intro-section" aria-labelledby="visible-time-title">
           <div class="decay-story-copy">
-            <h2 id="visible-time-title">But can less do enough?</h2>
-            <p>Keeping dozens of subjects in view is where a plain list begins to strain—and where flexible tools can become systems you also have to maintain.</p>
-            <p class="decay-choice">LivingNotes starts in the middle: enough structure to let an interest leave the foreground without making the next return feel like starting over.</p>
+            <h2 id="visible-time-title">Everything has a place</h2>
+            <p>Chronological notes become harder to navigate as ten subjects turn into twenty or fifty. More flexible tools can handle the scale, but they may also require you to design and maintain the system yourself.</p>
+            <p class="decay-choice">LivingNotes uses spatial order instead. Subjects remain where you put them, allowing the garden to become a map you recognize.</p>
           </div>
           <figure class="research-placeholder placeholder-wide">
-            <div class="research-placeholder-frame placeholder-light" role="img" aria-label="Placeholder for changing plant states">
+            <div class="research-placeholder-frame placeholder-light" role="img" aria-label="Placeholder for subjects arranged in familiar places">
               <span class="placeholder-circle"></span>
               <span class="placeholder-circle placeholder-circle-muted"></span>
               <span class="placeholder-circle placeholder-circle-faded"></span>
             </div>
-            <figcaption>Future visual: many ongoing subjects held in one simple structure.</figcaption>
+            <figcaption>Future visual: many subjects remaining in familiar places.</figcaption>
           </figure>
         </article>
 
         <article class="feature-chapter repair-section" aria-labelledby="repair-title">
           <div class="decay-story-copy">
-            <h2 id="repair-title">How do things stay findable?</h2>
-            <p>The answer begins with space: sections hold plants, plants hold notes, and subjects stay where you put them until the garden becomes a familiar map.</p>
-            <p>But a stable map cannot sort itself by recency, so the plants change in growth and color instead. What has been active—or quiet—becomes visible without rearranging everything you know.</p>
+            <h2 id="repair-title">The garden shows change</h2>
+            <p>A stable map cannot move recent things to the top without becoming unfamiliar. LivingNotes changes the plants instead.</p>
+            <p>Growth can reflect investment, colored leaves can show where attention has been, and conditions can make the state of a large collection visible without producing another feed or notification queue.</p>
           </div>
           <figure class="research-placeholder placeholder-phone">
-            <div class="research-placeholder-frame placeholder-dark" role="img" aria-label="Placeholder for repairing a decayed note">
+            <div class="research-placeholder-frame placeholder-dark" role="img" aria-label="Placeholder for growth, colored leaves, and plant conditions">
               <span class="placeholder-line"></span>
               <span class="placeholder-line placeholder-line-short"></span>
               <span class="placeholder-line placeholder-line-accent"></span>
               <span class="placeholder-line"></span>
             </div>
-            <figcaption>Future visual: stable places with changing plant states.</figcaption>
+            <figcaption>Future visual: growth, colored leaves, and changing conditions.</figcaption>
           </figure>
         </article>
 
         <article class="feature-chapter coexistence-section" aria-labelledby="coexistence-title">
           <div class="decay-story-copy">
-            <h2 id="coexistence-title">But will you return?</h2>
-            <p>Seeing that a note has been quiet may not be enough, so a few characters gradually change while the original writing stays safe and a press repairs each one.</p>
-            <p>There is no quiz, streak, or overdue task. The experiment asks whether this small interaction can invite a return without becoming another obligation.</p>
+            <h2 id="coexistence-title">Small games invite return</h2>
+            <p>Seeing that something has changed may not be enough, so LivingNotes experiments with small games that ask you to engage with older material yourself.</p>
+            <p>Decay is one example: characters gradually change, and pressing one repairs it while the original writing remains safe. Future experiments may involve recognizing, sorting, connecting, or reconsidering what you wrote.</p>
           </div>
           <figure class="research-placeholder placeholder-wide">
-            <div class="research-placeholder-frame placeholder-sage" role="img" aria-label="Placeholder for LivingNotes alongside an existing notes app">
+            <div class="research-placeholder-frame placeholder-sage" role="img" aria-label="Placeholder for playful return mechanics including Decay">
               <span class="placeholder-panel"></span>
               <span class="placeholder-plus">+</span>
               <span class="placeholder-panel placeholder-panel-accent"></span>
             </div>
-            <figcaption>Future visual: press, hold, and repair a changed character.</figcaption>
+            <figcaption>Future visual: Decay as one of several playful return experiments.</figcaption>
           </figure>
         </article>
       </div>
@@ -183,11 +183,11 @@ const plantFieldNames = Array.from(
 
     <section class="product-section shell" aria-labelledby="inside-title">
       <div class="section-heading">
-        <h2 id="inside-title">Does it replace everything?</h2>
-        <p class="section-description">The result does not need to hold everything. LivingNotes is for ongoing interests, long-running questions, and the parts of life that are easy to lose in a chronological list.</p>
-        <p class="section-description section-description-followup">For $10, you get a lifetime license and help test whether this smaller approach can sustain itself. No grand promises—just a useful experiment at a fair price.</p>
+        <h2 id="inside-title">The proposal comes together</h2>
+        <p class="section-description">Spatial design helps organize the collection. The garden makes its state visible, and lightweight games create reasons to return without requiring LivingNotes to continually read and interpret every note.</p>
+        <p class="section-description section-description-followup">That is how we plan to test the thesis: whether a carefully designed, device-side system can remain useful at scale—and commercially viable for $10 instead of another subscription.</p>
         <p class="footer-smile">:D</p>
-        <p class="launch-badge launch-badge-light"><small>Coming soon · lifetime license</small>$10 once</p>
+        <p class="launch-badge launch-badge-light"><small>Coming soon · permanent unlock</small>$10 once</p>
       </div>
 
       <div class="plant-field-window" role="img" aria-label="An expansive grid of LivingNotes plants continuing beyond the visible area">

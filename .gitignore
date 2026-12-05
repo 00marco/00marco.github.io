@@ -4,4 +4,4 @@ dist/
 .DS_Store
 *.log
 /ExportedAssets/
-/research/
+.obsidian/
