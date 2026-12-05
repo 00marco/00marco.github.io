@@ -18,17 +18,17 @@ It should establish legitimacy, explain the current proposition in one scroll, a
 
 ## Current narrative
 
-Lead with the $10 permanent offer and state the internal thesis openly as the proposal being tested. Follow it immediately with the modest line “LivingNotes is an attempt to find out” rather than presenting the thesis as a proven claim.
+Lead with the $10 permanent offer, introduce LivingNotes as a notes app with a built-in mini-game, and frame the benefit as a question the app is testing.
 
 Explain the method in this order:
 
-1. Small games invite direct engagement with older material, with Decay immediately presented as one example rather than a separate pillar.
-2. The plant-based interface provides one language for areas, subjects, individual writing, visible state, and future mechanics.
-3. Stable spatial organization lets many subjects remain recognizable without requiring the user to build a complex system.
-4. Growth, colored leaves, and conditions make change visible without rearranging the map.
-5. The closing synthesis explains how spatial design, visible plant state, and lightweight games may avoid continuous content interpretation and make a permanent $10 purchase commercially viable.
+1. Introduce the plant as the visual metaphor for a note.
+2. Show Decay as a light, optional interaction for revisiting what you wrote.
+3. Introduce the garden at the collection level, with sections grouping plants into familiar places.
+4. Show how leaf color signals recency at a glance in place of a notification.
+5. Return to the opening question in the closing section and repeat the offer.
 
-On desktop, present the small-games and visual-system explanations together as equal columns in one compressed row. On mobile, stack small games first and the visual system second.
+Stack these sections in a single column on desktop and mobile. Use one idea per section so the sequence can also work for listing and social carousels.
 
 Do not add a generic replacement-comparison section to the current page. End by returning to how the proposed system intends to achieve the thesis.
 
@@ -38,6 +38,7 @@ Do not add a generic replacement-comparison section to the current page. End by 
 - Make each section build causally on the previous one rather than reading as an independent feature block.
 - Use no eyebrow labels, subtitles, or small pre-heading text above section titles.
 - Keep section headings to approximately five words or fewer.
+- Outside the hero, keep every landing-page section heading on one line at supported viewport widths. Fit the heading within its body copy column and keep it visibly larger than the paragraph text. Shorten the heading before reducing it below a readable size.
 - Use no more than two body paragraphs per section.
 - Use no more than two sentences per paragraph; prefer one when possible.
 - Cut secondary ideas rather than compressing them into difficult sentences.
@@ -54,11 +55,11 @@ The page may call the purchase a `$10 lifetime license` or `$10 permanent unlock
 
 Use this currently approved working thesis in the hero:
 
-> Can thoughtful design and a little gamification make large personal collections manageable—without complex setup, compute-heavy infrastructure, or a subscription?
+> LivingNotes is a notes app with a built-in mini-game. It’s a small experiment: can a few playful design choices make it easier to keep track of dozens of things at once?
 
 Follow it with:
 
-> LivingNotes is an attempt to find out.
+> Its modest scope and lightweight infrastructure make a low one-time price practical—not a temporary launch discount.
 
 This is the public direction being tested now, not a final or permanent slogan. Replace it only after Marco explicitly approves another public expression.
 

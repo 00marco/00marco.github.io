@@ -18,6 +18,8 @@ This internal distinction should guide strategy without being stated literally i
 
 ## Voice
 
+Use Bricolage Grotesque for website display type and DM Sans for body copy. Give the site a more playful, less formal feel through typography and the game's visual details while keeping the reading experience calm.
+
 - Direct, concise, specific, and conversational.
 - Confident enough to charge money; modest enough to admit uncertainty.
 - Explain what the app does and why a feature exists before telling a founder story.

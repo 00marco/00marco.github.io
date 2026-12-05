@@ -113,37 +113,31 @@ const plantFieldNames = Array.from(
 
     <section class="incubation decay-story" aria-label="The LivingNotes idea">
       <div class="shell incubation-inner">
-        <article class="feature-chapter paired-concepts-section" id="idea" aria-label="How LivingNotes encourages return and organizes information">
-          <div class="paired-concepts-grid">
-            <section class="paired-concept" aria-labelledby="return-title">
-              <div class="decay-story-copy">
-                <h2 id="return-title">Small games invite return</h2>
-                <p>LivingNotes tests small, optional activities that give you a reason to engage with older material yourself.</p>
-                <p>Decay is one example: characters gradually change while the original writing remains safe, and pressing one repairs it. Other experiments may involve recognizing, sorting, connecting, or reconsidering what you wrote.</p>
-              </div>
-              <div class="paired-concept-visual paired-game-visual" aria-hidden="true">
-                <span></span><span></span><span></span><span></span>
-              </div>
-            </section>
+        <article class="feature-chapter paired-concepts-section" id="idea" aria-labelledby="plant-title">
+          <div class="decay-story-copy">
+            <h2 id="plant-title">Why a plant?</h2>
+            <p>Every note is a plant. That gives it a place you can recognize, a way to change over time, and something to do when you come back.</p>
+          </div>
+          <div class="paired-concept-visual paired-system-visual" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+        </article>
 
-            <section class="paired-concept" aria-labelledby="system-title">
-              <div class="decay-story-copy">
-                <h2 id="system-title">One visual system</h2>
-                <p>Sections represent areas of life, plants represent subjects, and cards contain the individual things you write down.</p>
-                <p>Growth, colored leaves, and conditions use the same visual language, making the state of a large collection—and new mechanics—easier to recognize.</p>
-              </div>
-              <div class="paired-concept-visual paired-system-visual" aria-hidden="true">
-                <span></span><span></span><span></span>
-              </div>
-            </section>
+        <article class="feature-chapter paired-concepts-section" aria-labelledby="return-title">
+          <div class="decay-story-copy">
+            <h2 id="return-title">Notes App + Mini-Game</h2>
+            <p>In Decay, a few letters fade from view as a note sits. Tap them back in for a little something to fiddle with while you get back into what you wrote.</p>
+            <p>You can skip the game and read your original note anytime.</p>
+          </div>
+          <div class="paired-concept-visual paired-game-visual" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
           </div>
         </article>
 
         <article class="feature-chapter decay-intro-section" aria-labelledby="visible-time-title">
           <div class="decay-story-copy">
-            <h2 id="visible-time-title">Everything has a place</h2>
-            <p>Chronological notes become harder to navigate as ten subjects turn into twenty or fifty. More flexible tools can handle the scale, but they may also require you to design and maintain the system yourself.</p>
-            <p class="decay-choice">LivingNotes uses spatial order instead. Subjects remain where you put them, allowing the garden to become a map you recognize.</p>
+            <h2 id="visible-time-title">Plants make a garden</h2>
+            <p>Group your plants into sections, like beds in a garden. Give a project, a hobby, or anything you keep coming back to a spot of its own.</p>
           </div>
           <figure class="research-placeholder placeholder-wide">
             <div class="research-placeholder-frame placeholder-light" role="img" aria-label="Placeholder for subjects arranged in familiar places">
@@ -157,9 +151,8 @@ const plantFieldNames = Array.from(
 
         <article class="feature-chapter repair-section" aria-labelledby="repair-title">
           <div class="decay-story-copy">
-            <h2 id="repair-title">Change stays visible</h2>
-            <p>A stable map cannot move recent things to the top without becoming unfamiliar. LivingNotes changes the plants instead.</p>
-            <p>Growth can reflect investment, colored leaves can show where attention has been, and conditions can make the state of a large collection visible without producing another feed or notification queue.</p>
+            <h2 id="repair-title">Time shows in leaves</h2>
+            <p>Leaf color shows how recently you’ve tended to a note. When you open a section, you can see what’s been sitting awhile without waiting for a notification.</p>
           </div>
           <figure class="research-placeholder placeholder-phone">
             <div class="research-placeholder-frame placeholder-dark" role="img" aria-label="Placeholder for growth, colored leaves, and plant conditions">
@@ -177,9 +170,8 @@ const plantFieldNames = Array.from(
 
     <section class="product-section shell" aria-labelledby="inside-title">
       <div class="section-heading">
-        <h2 id="inside-title">The proposal comes together</h2>
-        <p class="section-description">Spatial design keeps the collection recognizable. Plants make its state visible, while lightweight games create reasons to return and engage with the material yourself.</p>
-        <p class="section-description section-description-followup">That is how LivingNotes plans to test the thesis: whether a carefully designed, device-side system can remain useful at scale—and commercially viable for $10 instead of another subscription.</p>
+        <h2 id="inside-title">Back to the experiment</h2>
+        <p class="section-description">Can a place for each note, a little reason to return, and a glance at what’s changed help you keep track of dozens of things? That’s what LivingNotes is trying to find out.</p>
         <p class="footer-smile">:D</p>
         <p class="launch-badge launch-badge-light"><small>Coming soon · permanent unlock</small>$10 once</p>
       </div>
@@ -489,7 +481,7 @@ const plantFieldNames = Array.from(
   h1,
   h2 {
     margin: 0;
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 400;
     letter-spacing: -0.045em;
     line-height: 0.99;
@@ -833,7 +825,7 @@ const plantFieldNames = Array.from(
   .feature-number {
     margin: 0 0 18px;
     color: #8cab90;
-    font-family: var(--serif);
+    font-family: var(--display);
     font-size: 0.9rem;
     letter-spacing: 0.08em;
   }
@@ -841,7 +833,7 @@ const plantFieldNames = Array.from(
   .feature-copy h3 {
     margin: 0;
     color: #262a27;
-    font-family: var(--serif);
+    font-family: var(--display);
     font-size: clamp(2.25rem, 4vw, 4rem);
     font-weight: 400;
     letter-spacing: -0.045em;
@@ -994,7 +986,7 @@ const plantFieldNames = Array.from(
 
   .sample-note-card p {
     margin: 24px 0 0;
-    font-family: var(--serif);
+    font-family: var(--display);
     font-size: 1.18rem;
     line-height: 1.35;
   }
@@ -2299,7 +2291,7 @@ const plantFieldNames = Array.from(
   .structure-section .feature-copy h2 {
     margin: 0;
     color: #262a27;
-    font-family: var(--serif);
+    font-family: var(--display);
     font-size: clamp(2.35rem, 4vw, 4.2rem);
     font-weight: 400;
     letter-spacing: -0.045em;
@@ -2574,7 +2566,7 @@ const plantFieldNames = Array.from(
   .decay-story-copy h2 {
     max-width: 680px;
     margin: 0;
-    font-family: var(--serif);
+    font-family: var(--display);
     font-size: clamp(2.35rem, 4vw, 4.2rem);
     font-weight: 400;
     letter-spacing: -0.045em;
@@ -3190,7 +3182,7 @@ const plantFieldNames = Array.from(
 
   .placeholder-plus {
     color: #728074;
-    font-family: var(--serif);
+    font-family: var(--display);
     font-size: clamp(2rem, 4vw, 3.5rem);
   }
 
@@ -3249,5 +3241,24 @@ const plantFieldNames = Array.from(
       min-height: 440px;
       border-radius: 30px;
     }
+  }
+  #top .decay-story .feature-chapter {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .decay-story-copy,
+  .section-heading {
+    container-type: inline-size;
+  }
+
+  #top .decay-story-copy h2,
+  #top .section-heading h2 {
+    max-width: 100%;
+    font-family: var(--display);
+    font-size: clamp(1.2rem, 6.3cqi, 2.9rem);
+    font-weight: 600;
+    line-height: 1.08;
+    text-wrap: nowrap;
   }
 </style>
