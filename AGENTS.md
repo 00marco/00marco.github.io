@@ -27,8 +27,8 @@ Research, inbox notes, explorations, and historical files provide context. They 
 - Ask the user when a contradiction would materially change product behavior, safety, pricing, public claims, or implementation. Do not interrupt for harmless wording differences.
 - Keep each rule in one canonical specification. Link to it rather than copying it into several documents.
 - When processing an inbox note, preserve the original, compare it with current specifications, surface material contradictions, then link it to any resulting specification or decision.
-- Ask Marco immediately before every `git commit`. Do not treat earlier blanket permission or permission from a previous commit as authorization for another commit.
-- After a commit succeeds, ask Marco again immediately before every `git push`. Commit permission does not imply push permission, and earlier blanket push permission does not carry forward.
+- Ask Marco immediately before every `git commit`. Include a quick overview of the changes that will be committed and the proposed commit message. Do not treat earlier blanket permission or permission from a previous commit as authorization for another commit.
+- After a commit succeeds, ask Marco again immediately before every `git push`. Include a quick overview of the commit or commits and the destination branch. Commit permission does not imply push permission, and earlier blanket push permission does not carry forward.
 - Mention specification and decision changes in the final handoff.
 
 ## Validation

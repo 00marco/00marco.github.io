@@ -48,7 +48,7 @@ This document governs the LivingNotes marketing website in this repository. It d
 
 ## Commit and push approval
 
-- Ask Marco immediately before each individual commit.
-- Ask Marco separately immediately before each individual push, after the commit has succeeded.
+- Ask Marco immediately before each individual commit and include a quick overview of the staged changes plus the proposed commit message.
+- Ask Marco separately immediately before each individual push, after the commit has succeeded, and include a quick overview of what will be pushed and the destination branch.
 - Do not rely on blanket, standing, inferred, or previously used permission for either action.
 - Preparing changes, staging files, and running validation do not authorize committing or pushing them.

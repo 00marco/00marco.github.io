@@ -44,6 +44,7 @@ Do not repeatedly lead with “no AI.” Communicate technical modesty through u
 ## Visual character
 
 - Treat the plant-based system as functional information design, not decorative theming or a lifestyle metaphor.
+- “Living notes need tending” is approved wording for the specific behavior of revisiting notes. The plant metaphor is designed to make maintenance a habit: leaf color gives people a quiet cue to return, and optional interactions like Decay give them something to do when they get there. Treat habit formation as a design intention and keep the safety of the original writing clear.
 - Use one coherent visual model: spatial sections organize areas, plants identify subjects, growth reflects investment, colored leaves express state over time, and conditions support return mechanics.
 - Use stable plants, growth, color, and condition changes as one coherent visual language.
 - Favor warm restraint, readable typography, spacious layouts, and deliberate animation.

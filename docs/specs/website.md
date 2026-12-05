@@ -23,13 +23,13 @@ Lead with the $10 permanent offer, introduce LivingNotes as a notes app with a b
 Explain the method in this order:
 
 1. Introduce the plant as the visual metaphor for a note.
-2. Introduce the three examples with “What can we do with that metaphor?”
+2. End the plant introduction’s body copy with “What can we do with that metaphor?” to lead into the three examples.
 3. Show how yellow leaves offer a quiet cue to revisit a note.
 4. Describe optional, hands-on mini-games for revisiting what you wrote. Leave the specific mechanics for people to discover in the app.
 5. Show how a grid and sections give plants familiar places.
 6. Close by asking whether thoughtful design, a consistent metaphor, and a few mini-games are enough to manage personal knowledge. Repeat the offer.
 
-Stack these sections in a single column on desktop and mobile. Use one idea per section so the sequence can also work for listing and social carousels.
+Keep the sections in a vertical sequence. On desktop, start with the description on the left and the visual on the right, then alternate sides for each feature section. On mobile, stack each description above its visual. Use one idea per section so the sequence can also work for listing and social carousels.
 
 Do not add a generic replacement-comparison section to the current page. End by returning to how the proposed system intends to achieve the thesis.
 
