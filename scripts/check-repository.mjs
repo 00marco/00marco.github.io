@@ -14,7 +14,7 @@ const repositoryRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const warningLimit = 2 * 1024 * 1024;
 const hardLimit = 5 * 1024 * 1024;
 const existingLargeFiles = new Map([
-  ["public/images/decay-step-3-hold.gif", 11 * 1024 * 1024],
+  ["public/images/landing/games/decay-step-3-hold.gif", 11 * 1024 * 1024],
 ]);
 const failures = [];
 const warnings = [];

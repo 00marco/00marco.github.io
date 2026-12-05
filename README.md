@@ -58,35 +58,34 @@ The included terms are a plain starter, not jurisdiction-specific legal advice. 
 
 ## Editing and replacing images
 
-Browser-ready image assets live in `public/images/`. All images currently used by the homepage are configured in one place: `src/config.ts` under `SITE_ASSETS`.
+Browser-ready image assets live in `public/images/` and are organized by role:
 
-| File | Where it appears | Format guidance |
-| --- | --- | --- |
-| `livingnotes-garden-iphone.png` | Hero phone and workflow garden | PNG, 1206 × 2622 px |
-| `livingnotes-overview-ipad.png` | Hero iPad | PNG, 2360 × 1640 px |
-| `livingnotes-garden-mac.png` | Hero Mac and garden feature | Transparent PNG, 2326 × 1864 px |
-| `livingnotes-cards-ipad.png` | Small cards feature | PNG, 2360 × 1640 px |
-| `livingnotes-decay-before-iphone.png` | Workflow hold state | PNG, 1206 × 2622 px |
-| `livingnotes-decay-after-iphone.png` | Workflow repaired state | PNG, 1206 × 2622 px |
-| `livingnotes-decay-cutout.png` | Decay/card section | PNG with a genuinely transparent background |
-| `pointing-hand.png` | Exact hand layered over the phone by CSS | Transparent PNG, 512 × 512 px |
-| `livingnotes-preview.jpg` | Social sharing preview | JPEG, 1200 × 630 px |
-| `favicon.svg` | Browser icon | SVG; stored directly in `public/` |
+```text
+public/images/
+  devices/                 transparent iPhone, iPad, and Mac cutouts
+  landing/
+    games/                 Decay, repair, and interaction assets
+    spatial-order/         section and collection overviews
+    visible-change/        plant-state animations and posters
+    visual-system/         cards and information-model assets
+  plants/                  individual transparent plant states
+  social/                  sharing previews
+```
 
-The following files are retained as source/reference screenshots but are not currently rendered on the homepage: `livingnotes-decay.png`, `livingnotes-ipad.jpg`, and `livingnotes-note.jpg`.
+Principal paths, dimensions, and accessible descriptions are configured in `src/config.ts` under `SITE_ASSETS`. Source/reference screenshots that should not ship with the website live in `design/reference/screens/`.
 
 ### Fastest replacement workflow
 
-1. Open the existing file from `public/images/` in Photoshop.
+1. Open the existing file from its section folder in `public/images/`.
 2. Make your edits, or place your replacement artwork into a document with the same canvas dimensions.
-3. Export it back into `public/images/` with the exact same filename, replacing the old exported file.
+3. Export it back into the same section folder with the exact same filename, replacing the old exported file.
 4. For JPEGs, export in sRGB at roughly 82–88% quality. For the phone cutout, export as PNG with transparency enabled.
 5. Run `npm run dev` and refresh the browser. If the old image is cached, do a hard refresh.
 6. Run `npm run build` before deploying.
 
 Keeping the same filename and dimensions means no code changes are needed. If you change either, edit the corresponding `src`, `width`, and `height` values in `SITE_ASSETS` inside `src/config.ts`. Width and height should match the exported pixel dimensions; Astro uses them to reserve the correct layout space while the image loads.
 
-The four `decay-step-*.png` files use the same transparent `917 × 1715` phone framing as `livingnotes-decay-cutout.png`. Keep the pixels outside the physical phone transparent when replacing them. Step 1 should show the yellow garden state, step 2 the affected note, step 3 the caterpillar and hold instruction, and step 4 the same note repaired.
+The four `landing/games/decay-step-*.png` files use the same transparent `917 × 1715` phone framing as `landing/games/livingnotes-decay-cutout.png`. Keep the pixels outside the physical phone transparent when replacing them. Step 1 should show the yellow plant state, step 2 the affected note, step 3 the caterpillar and hold instruction, and step 4 the same note repaired.
 
 Keep layered Photoshop working files outside `public/`—for example in a local `design-source/` folder—and export only flattened web assets into `public/images/`. Files inside `public/` are copied directly into the deployed website.
 
