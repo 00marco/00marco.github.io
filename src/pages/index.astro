@@ -2957,9 +2957,7 @@ const plantFieldNames = Array.from(
   }
 
   .paired-concepts-section {
-    display: block !important;
-    min-height: 0 !important;
-    padding-block: clamp(78px, 10vw, 132px) !important;
+    min-width: 0;
   }
 
   .paired-concepts-grid {
@@ -3222,10 +3220,6 @@ const plantFieldNames = Array.from(
   }
 
   @media (max-width: 680px) {
-    .paired-concepts-section {
-      padding-block: 72px !important;
-    }
-
     .paired-concept-visual {
       min-height: 150px;
       padding: 22px;
@@ -3248,6 +3242,24 @@ const plantFieldNames = Array.from(
   #top .decay-story .feature-chapter {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    gap: clamp(24px, 4vw, 42px);
+    padding-block: clamp(40px, 7vw, 86px);
+  }
+
+  #top .decay-story .feature-chapter > * {
+    order: 0;
+  }
+
+  #top .decay-story .decay-story-copy,
+  #top .section-heading {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #top .decay-story .feature-chapter .decay-story-copy {
+    margin-inline: 0;
+    text-align: left;
   }
 
   .decay-story-copy,
@@ -3268,9 +3280,13 @@ const plantFieldNames = Array.from(
 
   #top .metaphor-transition {
     max-width: none;
+    order: 0;
+    margin: 0;
+    padding-block: clamp(20px, 4vw, 48px);
+    text-align: left;
   }
 
-  #top .repair-section .decay-story-copy h3 {
-    color: #fff;
+  #top :is(.repair-section, .decay-intro-section) .decay-story-copy h3 {
+    color: inherit;
   }
 </style>
