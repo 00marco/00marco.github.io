@@ -23,4 +23,4 @@ Lower infrastructure requirements protect privacy, keep the product understandab
 
 ## Public wording status
 
-The public expression remains undecided. No proposed public version should be treated as approved without Marco's explicit confirmation.
+The internal thesis is currently also being tested as the landing page's working public expression. This is not final or permanent positioning; another public formulation may replace it after testing or Marco's explicit approval.

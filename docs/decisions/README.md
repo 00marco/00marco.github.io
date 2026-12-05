@@ -20,3 +20,8 @@ Decision records explain meaningful changes to current specifications. They pres
 - [Use design and play instead of continuous analysis](2026-12-05-design-and-play-over-continuous-analysis.md)
 - [Use a thesis-led garden narrative](2026-12-05-thesis-led-garden-narrative.md)
 - [Use dependency-free local Git safety hooks](2026-12-05-local-git-safety-hooks.md)
+- [Treat game design as the stronger differentiator](2026-12-05-game-design-as-differentiator.md)
+- [Route chat through internal documentation](2026-12-05-chat-to-document-routing.md)
+- [Use plant language sparingly](2026-12-05-use-plant-language-sparingly.md)
+- [Pair games and the visual system](2026-12-05-pair-games-and-visual-system.md)
+- [Require approval for every commit and push](2026-12-05-require-commit-and-push-approval.md)

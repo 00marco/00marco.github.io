@@ -36,7 +36,11 @@ LivingNotes may claim that ordinary writing and revisiting work offline. iCloud 
 
 The commercial hypothesis is that designed structure and playful user interaction can provide useful help with large collections without requiring expensive, continuous processing of note contents. Lower infrastructure costs make a low one-time price more plausible than a recurring subscription.
 
-The exact public expression of this thesis remains undecided. Do not promote an agent-generated slogan or thesis line into marketing copy without Marco's explicit approval.
+The thesis currently used on the landing page is an approved working public expression:
+
+> Can thoughtful design and a little gamification make large personal collections manageable—without complex setup, compute-heavy infrastructure, or a subscription?
+
+This is the direction being tested now, not permanent or final positioning. Future evidence, copy testing, or an explicit decision from Marco may replace it. Do not treat nearby agent-generated variants as approved merely because they express the same internal thesis.
 
 Do not make memory improvement a public promise. Public benefits should focus on continuity, recognition, revisiting, and keeping many subjects understandable.
 
@@ -46,5 +50,6 @@ Do not make the absence of AI a repeated headline or ideological position.
 
 - Apple Notes is the default reference for convenient capture and retrieval.
 - Obsidian, Notion, and similar systems represent flexible but maintenance-heavy organization.
+- Flexible tools can reproduce hierarchy and spatial organization, but they generally leave users to invent and maintain the rules. LivingNotes' stronger internal distinction is a coherent game layer designed together with the information structure.
 - Study and spaced-repetition products represent explicit review machinery LivingNotes should not imitate.
 - LivingNotes should describe its smaller alternative without attacking those products or their users.

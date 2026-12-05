@@ -23,6 +23,8 @@ This is an internal product and business question, not approved public copy. The
 - Stable spatial arrangement can help a large collection become familiar.
 - Plants can compress note-level activity into a readable overview.
 - Gentle, playful interactions may create reasons to revisit older writing.
+- Flexible tools already let users construct hierarchies; a coherent, built-in game layer is harder for users to reproduce themselves and may be the stronger product differentiator.
+- Organization supports the game layer by giving its rules and effects stable objects to act on. The hierarchy is necessary infrastructure, not the entire innovation.
 - Designed interactions can ask the user to re-encounter and interpret older notes instead of outsourcing that work to compute-intensive automated analysis.
 - The user should remain responsible for interpreting their writing; the product should not depend on opaque analysis to make the collection useful.
 - A product that avoids costly content-processing infrastructure may be able to remain commercially viable without recurring subscription revenue.
@@ -40,7 +42,7 @@ This is an internal product and business question, not approved public copy. The
 
 ## Experimental mechanics
 
-LivingNotes may test playful or game-like mechanics that make returning feel different from ordinary retrieval. These mechanics should remain understandable, low pressure, and subordinate to writing.
+LivingNotes may test playful or game-like mechanics that make returning feel different from ordinary retrieval. Game design can be central to the product's differentiation while individual mechanics remain understandable, low pressure, and subordinate to the user's writing.
 
 These mechanics are not decorative extras. They are part of the low-infrastructure product strategy: rather than paying a service to continually interpret the archive, LivingNotes can design small activities that help the user look, recognize, repair, sort, connect, or reconsider for themselves.
 

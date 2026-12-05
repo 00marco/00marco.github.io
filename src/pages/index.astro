@@ -113,21 +113,30 @@ const plantFieldNames = Array.from(
 
     <section class="incubation decay-story" aria-label="The LivingNotes idea">
       <div class="shell incubation-inner">
-        <article class="feature-chapter attention-section" id="idea" aria-labelledby="attention-title">
-          <div class="decay-story-copy">
-            <h2 id="attention-title">One garden, one language</h2>
-            <p>LivingNotes uses a garden as the organizing language for the entire app. Sections become areas of life, plants become subjects, and cards hold the individual things you write down.</p>
-            <p>The metaphor gives many different kinds of information one structure that can be understood at a glance.</p>
+        <article class="feature-chapter paired-concepts-section" id="idea" aria-label="How LivingNotes encourages return and organizes information">
+          <div class="paired-concepts-grid">
+            <section class="paired-concept" aria-labelledby="return-title">
+              <div class="decay-story-copy">
+                <h2 id="return-title">Small games invite return</h2>
+                <p>LivingNotes tests small, optional activities that give you a reason to engage with older material yourself.</p>
+                <p>Decay is one example: characters gradually change while the original writing remains safe, and pressing one repairs it. Other experiments may involve recognizing, sorting, connecting, or reconsidering what you wrote.</p>
+              </div>
+              <div class="paired-concept-visual paired-game-visual" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </section>
+
+            <section class="paired-concept" aria-labelledby="system-title">
+              <div class="decay-story-copy">
+                <h2 id="system-title">One visual system</h2>
+                <p>Sections represent areas of life, plants represent subjects, and cards contain the individual things you write down.</p>
+                <p>Growth, colored leaves, and conditions use the same visual language, making the state of a large collection—and new mechanics—easier to recognize.</p>
+              </div>
+              <div class="paired-concept-visual paired-system-visual" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+            </section>
           </div>
-          <figure class="research-placeholder placeholder-wide">
-            <div class="research-placeholder-frame" role="img" aria-label="Placeholder for a spatial garden overview">
-              <span class="placeholder-block placeholder-block-large"></span>
-              <span class="placeholder-block"></span>
-              <span class="placeholder-block"></span>
-              <span class="placeholder-block placeholder-block-tall"></span>
-            </div>
-            <figcaption>Future visual: sections, plants, and cards sharing one visual language.</figcaption>
-          </figure>
         </article>
 
         <article class="feature-chapter decay-intro-section" aria-labelledby="visible-time-title">
@@ -148,7 +157,7 @@ const plantFieldNames = Array.from(
 
         <article class="feature-chapter repair-section" aria-labelledby="repair-title">
           <div class="decay-story-copy">
-            <h2 id="repair-title">The garden shows change</h2>
+            <h2 id="repair-title">Change stays visible</h2>
             <p>A stable map cannot move recent things to the top without becoming unfamiliar. LivingNotes changes the plants instead.</p>
             <p>Growth can reflect investment, colored leaves can show where attention has been, and conditions can make the state of a large collection visible without producing another feed or notification queue.</p>
           </div>
@@ -163,29 +172,14 @@ const plantFieldNames = Array.from(
           </figure>
         </article>
 
-        <article class="feature-chapter coexistence-section" aria-labelledby="coexistence-title">
-          <div class="decay-story-copy">
-            <h2 id="coexistence-title">Small games invite return</h2>
-            <p>Seeing that something has changed may not be enough, so LivingNotes experiments with small games that ask you to engage with older material yourself.</p>
-            <p>Decay is one example: characters gradually change, and pressing one repairs it while the original writing remains safe. Future experiments may involve recognizing, sorting, connecting, or reconsidering what you wrote.</p>
-          </div>
-          <figure class="research-placeholder placeholder-wide">
-            <div class="research-placeholder-frame placeholder-sage" role="img" aria-label="Placeholder for playful return mechanics including Decay">
-              <span class="placeholder-panel"></span>
-              <span class="placeholder-plus">+</span>
-              <span class="placeholder-panel placeholder-panel-accent"></span>
-            </div>
-            <figcaption>Future visual: Decay as one of several playful return experiments.</figcaption>
-          </figure>
-        </article>
       </div>
     </section>
 
     <section class="product-section shell" aria-labelledby="inside-title">
       <div class="section-heading">
         <h2 id="inside-title">The proposal comes together</h2>
-        <p class="section-description">Spatial design helps organize the collection. The garden makes its state visible, and lightweight games create reasons to return without requiring LivingNotes to continually read and interpret every note.</p>
-        <p class="section-description section-description-followup">That is how we plan to test the thesis: whether a carefully designed, device-side system can remain useful at scale—and commercially viable for $10 instead of another subscription.</p>
+        <p class="section-description">Spatial design keeps the collection recognizable. Plants make its state visible, while lightweight games create reasons to return and engage with the material yourself.</p>
+        <p class="section-description section-description-followup">That is how LivingNotes plans to test the thesis: whether a carefully designed, device-side system can remain useful at scale—and commercially viable for $10 instead of another subscription.</p>
         <p class="footer-smile">:D</p>
         <p class="launch-badge launch-badge-light"><small>Coming soon · permanent unlock</small>$10 once</p>
       </div>
@@ -2967,6 +2961,88 @@ const plantFieldNames = Array.from(
     margin: 0;
   }
 
+  .paired-concepts-section {
+    display: block !important;
+    min-height: 0 !important;
+    padding-block: clamp(78px, 10vw, 132px) !important;
+  }
+
+  .paired-concepts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(28px, 5vw, 68px);
+  }
+
+  .paired-concept {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 34px;
+  }
+
+  .paired-concept .decay-story-copy {
+    max-width: none;
+  }
+
+  .paired-concept .decay-story-copy h2 {
+    font-size: clamp(2.2rem, 3.5vw, 3.7rem);
+  }
+
+  .paired-concept .decay-story-copy > p {
+    color: #606761;
+  }
+
+  .paired-concept-visual {
+    display: grid;
+    min-height: 180px;
+    margin-top: auto;
+    padding: 28px;
+    background: #dfe4dc;
+    border: 1px solid rgba(44, 53, 47, 0.16);
+    border-radius: 22px;
+  }
+
+  .paired-game-visual {
+    grid-template-columns: 1fr 0.72fr;
+    grid-auto-rows: 16px;
+    gap: 14px;
+    align-content: center;
+  }
+
+  .paired-game-visual span {
+    display: block;
+    background: rgba(72, 93, 73, 0.2);
+    border-radius: 999px;
+  }
+
+  .paired-game-visual span:nth-child(3) {
+    background: #e3bc4d;
+  }
+
+  .paired-system-visual {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    align-items: end;
+  }
+
+  .paired-system-visual span {
+    display: block;
+    height: 74%;
+    background: rgba(72, 93, 73, 0.18);
+    border: 1px solid rgba(72, 93, 73, 0.18);
+    border-radius: 50% 50% 20px 20px;
+  }
+
+  .paired-system-visual span:nth-child(2) {
+    height: 100%;
+    background: rgba(94, 121, 96, 0.3);
+  }
+
+  .paired-system-visual span:nth-child(3) {
+    height: 58%;
+    background: rgba(196, 155, 57, 0.28);
+  }
+
   .research-placeholder-frame {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -3119,6 +3195,17 @@ const plantFieldNames = Array.from(
   }
 
   @media (max-width: 900px) {
+    .paired-concepts-grid {
+      grid-template-columns: 1fr;
+      gap: 70px;
+    }
+
+    .paired-concept {
+      width: min(680px, 100%);
+      margin-inline: auto;
+      text-align: center;
+    }
+
     .coexistence-section {
       grid-template-columns: 1fr;
     }
@@ -3140,6 +3227,16 @@ const plantFieldNames = Array.from(
   }
 
   @media (max-width: 680px) {
+    .paired-concepts-section {
+      padding-block: 72px !important;
+    }
+
+    .paired-concept-visual {
+      min-height: 150px;
+      padding: 22px;
+      border-radius: 18px;
+    }
+
     .research-placeholder-frame {
       min-height: 310px;
       grid-auto-rows: 58px;

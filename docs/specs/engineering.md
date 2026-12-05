@@ -45,3 +45,10 @@ This document governs the LivingNotes marketing website in this repository. It d
 - Follow the authority and update rules in [`AGENTS.md`](../../AGENTS.md).
 - Use standard Markdown links so documentation works in GitHub, local editors, and Obsidian.
 - Keep generated output and personal Obsidian configuration untracked.
+
+## Commit and push approval
+
+- Ask Marco immediately before each individual commit.
+- Ask Marco separately immediately before each individual push, after the commit has succeeded.
+- Do not rely on blanket, standing, inferred, or previously used permission for either action.
+- Preparing changes, staging files, and running validation do not authorize committing or pushing them.

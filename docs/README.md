@@ -25,3 +25,5 @@ These are the instructions agents must follow today:
 Inbox notes, research, explorations, and historical documents are deliberately non-authoritative. When they conflict with a current specification, an agent should not silently promote either direction. It should ask only if the conflict materially affects behavior, safety, pricing, public claims, or implementation.
 
 Agents must also ask before adding materially new guidance to the current product, brand, market, or website specifications when that guidance was inferred from prompting or research. If Marco states something that contradicts current guidance, the contradiction must be surfaced and consolidated explicitly rather than silently overwritten.
+
+By default, statements Marco makes in chat belong in internal documentation, not public copy. Durable and non-conflicting direction may be added to the appropriate current specification; uncertain or exploratory thinking belongs in the [inbox](inbox/README.md). Public copy must be based on current specifications and accepted decisions unless Marco explicitly directs that particular chat content into the copy.

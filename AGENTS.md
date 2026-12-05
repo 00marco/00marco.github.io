@@ -19,11 +19,16 @@ Research, inbox notes, explorations, and historical files provide context. They 
 - Do not add or materially change product, brand, market, or website guidance based only on an agent's interpretation of prompting, research, or exploratory discussion. Ask Marco to approve the proposed addition before promoting it into a current specification.
 - When a new user statement contradicts or materially reframes stored guidance, show the conflict and ask Marco how the directions should be consolidated before editing the current specifications.
 - Update the relevant specification after Marco explicitly establishes or approves a durable direction.
+- Treat Marco's chat statements as inputs to internal documentation by default, not as approved public copy. Route clearly durable, non-conflicting direction into the relevant current specification; route uncertain, exploratory, or unfinished thinking into `docs/inbox/`.
+- Do not place wording, claims, examples, or ideas from chat directly into public copy unless Marco explicitly asks to add or implement them in the copy.
+- When drafting public copy, build from the current specifications and accepted decisions rather than unreconciled chat context or inbox notes.
 - Update implementation and documentation together when a request affects both.
 - Create a decision record only for a meaningful change, clarification, or reversal that future agents may need to understand.
 - Ask the user when a contradiction would materially change product behavior, safety, pricing, public claims, or implementation. Do not interrupt for harmless wording differences.
 - Keep each rule in one canonical specification. Link to it rather than copying it into several documents.
 - When processing an inbox note, preserve the original, compare it with current specifications, surface material contradictions, then link it to any resulting specification or decision.
+- Ask Marco immediately before every `git commit`. Do not treat earlier blanket permission or permission from a previous commit as authorization for another commit.
+- After a commit succeeds, ask Marco again immediately before every `git push`. Commit permission does not imply push permission, and earlier blanket push permission does not carry forward.
 - Mention specification and decision changes in the final handoff.
 
 ## Validation
