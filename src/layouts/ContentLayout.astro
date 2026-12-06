@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
-import PlantMark from "../components/PlantMark.astro";
+import { SITE_ASSETS } from "../config";
 
 interface Props {
   title: string;
@@ -18,7 +18,7 @@ const { title, description, eyebrow, heading, intro, updated, compact = false } 
 <BaseLayout {title} {description}>
   <header class="content-header shell">
     <a class="brand" href="/" aria-label="LivingNotes home">
-      <span class="brand-mark"><PlantMark size={32} /></span>
+      <span class="brand-mark"><img src={SITE_ASSETS.favicon.src} width="32" height="33" alt="" /></span>
       <span>LivingNotes</span>
     </a>
     <a class="back-link" href="/">Back to home</a>
@@ -38,7 +38,7 @@ const { title, description, eyebrow, heading, intro, updated, compact = false } 
   </main>
 
   <footer class="content-footer shell">
-    <a class="footer-brand" href="/"><PlantMark size={27} /><span>LivingNotes</span></a>
+    <a class="footer-brand" href="/"><img src={SITE_ASSETS.favicon.src} width="27" height="28" alt="" /><span>LivingNotes</span></a>
     <nav aria-label="Legal and support">
       <a href="/support/">Support</a>
       <a href="/terms/">Terms</a>
