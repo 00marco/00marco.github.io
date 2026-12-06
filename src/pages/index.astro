@@ -104,24 +104,46 @@ const plantFieldNames = Array.from(
       <div class="hero-copy reveal">
         <h1 id="hero-title">A small notes app.<br /><span>$10 for life.</span></h1>
         <p class="lede">Can thoughtful design and a little gamification make large personal collections manageable—without complex setup, compute-heavy infrastructure, or a subscription?</p>
-        <p class="lede hero-answer">LivingNotes is an attempt to find out.</p>
+        <p class="lede hero-answer">We built LivingNotes to find out.</p>
         <div class="hero-actions">
           <p class="launch-badge"><small>Coming soon · permanent unlock</small>$10 once</p>
         </div>
       </div>
     </section>
 
-    <section class="pitch-intro decay-story" id="idea" aria-labelledby="price-title">
-      <div class="shell">
-        <div class="decay-story-copy">
-          <h2 id="price-title">How do you make a $10 notes app?</h2>
-          <p>A notes app has to do more once you’re keeping track of dozens of things. We’re testing whether a familiar design and a few mini-games can make that manageable in an app simple enough to sell for $10 once.</p>
-        </div>
-        <div class="decay-story-copy">
-          <h2 id="plant-title">Why gardening?</h2>
-          <p>A good metaphor lets you start with something you already know. If you’re keeping track of dozens of things, the last thing you want is to learn a cockpit full of controls.</p>
-          <p>A garden is already a lot to keep track of, but a few familiar cues go a long way. You know where you planted things, you can see when leaves turn yellow, and there’s something you can do about it.</p>
-        </div>
+    <section class="pitch-intro decay-story" id="idea" aria-label="From checklists to gardens">
+      <div class="shell pitch-intro-layout">
+        <div hidden>
+          <div class="decay-story-copy">
+            <h2 id="price-title">How do you make a $10 notes app?</h2>
+            <p>A notes app has to do more once you’re keeping track of dozens of things. We’re testing whether a familiar design and a few mini-games can make that manageable in an app simple enough to sell for $10 once.</p>
+          </div>
+          <div class="decay-story-copy">
+            <h2 id="plant-title">Why gardening?</h2>
+            <p>A good metaphor lets you start with something you already know. If you’re keeping track of dozens of things, the last thing you want is to learn a cockpit full of controls.</p>
+            <p>A garden is already a lot to keep track of, but a few familiar cues go a long way. You know where you planted things, you can see when leaves turn yellow, and there’s something you can do about it.</p>
+          </div>
+          </div>
+        <figure class="pitch-intro-visual">
+          <picture>
+            <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visual-system/sticky-note-checklists.gif" />
+            <img src="/images/landing/visual-system/sticky-note-checklists.png" width="520" height="400" loading="lazy" alt="Overlapping sticky notes with long project checklists scrolling independently." />
+          </picture>
+          <figcaption>
+            <p>With this much to keep track of, it’s reasonable to want to pay for something that sorts it all out for you, even if it’s a subscription.</p>
+            <p>But what if all you needed were a few mini-games and a well-thought-out design?</p>
+          </figcaption>
+        </figure>
+        <figure class="pitch-intro-visual">
+          <picture>
+            <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visible-change/named-garden-growth.gif" />
+            <img src="/images/landing/visible-change/named-garden-growth.png" width="360" height="360" loading="lazy" alt="An empty grid fills with named plants that grow at different rates. Some slowly turn yellow and then green again." />
+          </picture>
+          <figcaption>
+            <p>To make this work, we used gardening as a metaphor. Big plants mean bigger notes. Yellowing plants need attention.</p>
+            <p>The amount of information stays the same, but a few familiar cues go a long way.</p>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -134,20 +156,28 @@ const plantFieldNames = Array.from(
           <article class="feature-chapter" aria-labelledby="return-title">
             <div class="decay-story-copy">
               <h3 id="return-title">We can make maintenance intuitive</h3>
-              <p>Tending a plant is hands-on. You pick off bugs, trim dead leaves, and loosen the soil.</p>
-              <p>Reviewing notes also requires you to engage deeply with the material you want to learn. We’re testing mini-games that give you a reason to revisit old notes.</p>
-              <p>From there, you decide which ones are still worth keeping.</p>
+              <p>Regular review helps keep your notes from becoming overwhelming. Living plants also need regular care to stay healthy.</p>
+              <p>We’re testing mini-games that connect the two to make reviewing notes an easier habit to build. Nothing too complex, just tiny interactions that get you to take another look at what you wrote.</p>
             </div>
-            <div class="feature-placeholder" aria-hidden="true"></div>
+            <figure class="feature-demo-figure">
+              <picture class="feature-demo feature-demo-repair">
+                <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/games/note-decay-repair-loop.gif" />
+                <img src="/images/landing/games/note-decay-repair-loop.png" width="600" height="400" loading="lazy" alt="A pointing hand clears faded letters in a note as its plant turns green." />
+              </picture>
+              <figcaption>For example: We mess up some of the letters. Tap and hold to fix them and review what you wrote along the way.</figcaption>
+            </figure>
           </article>
 
           <article class="feature-chapter" aria-labelledby="repair-title">
             <div class="decay-story-copy">
               <h3 id="repair-title">We can simplify notifications</h3>
               <p>When you’re keeping track of 20 things, a reminder for each one turns into a list you have to scroll through just to figure out what’s worth a look.</p>
-              <p>In LivingNotes, the plants tell you directly. When a note has been sitting for a while, its leaves turn yellow, so you can spot it as soon as you open a section.</p>
+              <p>In LivingNotes, the plants just act like real plants -- it's kinda obvious which ones need attention</p>
             </div>
-            <div class="feature-placeholder" aria-hidden="true"></div>
+            <picture class="feature-demo">
+              <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visible-change/plant-color-wave.gif" />
+              <img src="/images/landing/visible-change/plant-color-wave.png" width="360" height="360" loading="lazy" alt="Yellow leaves spread from the center of a five-by-five plant grid, then return to green from the outside in." />
+            </picture>
           </article>
 
           <article class="feature-chapter" aria-labelledby="visible-time-title">
@@ -157,7 +187,10 @@ const plantFieldNames = Array.from(
               <p>In LivingNotes, sections work like garden beds, with plants arranged in a grid.</p>
               <p>Give each project or hobby its own spot so you know where to pick it back up.</p>
             </div>
-            <div class="feature-placeholder" aria-hidden="true"></div>
+            <picture class="feature-demo feature-demo-wide">
+              <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/spatial-order/plant-grid-move.gif" />
+              <img src="/images/landing/spatial-order/plant-grid-move.png" width="520" height="310" loading="lazy" alt="A pointing hand moves a plant between two three-by-three sections, from Ideas into an empty spot in Projects." />
+            </picture>
           </article>
         </div>
     </section>
@@ -3246,6 +3279,58 @@ const plantFieldNames = Array.from(
     margin-top: clamp(32px, 5vw, 60px);
   }
 
+  .pitch-intro-layout {
+    display: grid;
+    gap: clamp(28px, 5vw, 64px);
+    align-items: start;
+  }
+
+  .pitch-intro-visual {
+    width: min(100%, 520px);
+    margin: 0;
+    justify-self: center;
+  }
+
+  .pitch-intro-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+  }
+
+  .pitch-intro-visual picture {
+    display: block;
+    position: relative;
+    aspect-ratio: 13 / 10;
+  }
+
+  .pitch-intro-visual picture img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .pitch-intro-visual figcaption {
+    margin-top: 12px;
+    line-height: 1.5;
+    color: #e5ded0;
+  }
+
+  .pitch-intro-visual figcaption p {
+    margin: 0;
+  }
+
+  .pitch-intro-visual figcaption p + p {
+    margin-top: 0.75em;
+  }
+
+  @media (min-width: 901px) {
+    .pitch-intro-layout {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+  }
+
   .pitch-examples {
     padding-block: clamp(28px, 5vw, 64px);
     background: #26352d;
@@ -3292,11 +3377,47 @@ const plantFieldNames = Array.from(
 
   }
 
-  .feature-placeholder {
+  .feature-demo {
+    display: grid;
     width: min(100%, 320px);
     aspect-ratio: 1;
     justify-self: center;
-    background: #d8dcd6;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #242629;
+  }
+
+  .feature-demo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .feature-demo-wide {
+    width: min(100%, 520px);
+    aspect-ratio: 52 / 31;
+  }
+
+  .feature-demo-repair {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    background: transparent;
+    border-radius: 0;
+  }
+
+  .feature-demo-figure {
+    width: min(100%, 480px);
+    margin: 0;
+    justify-self: center;
+  }
+
+  .feature-demo-figure figcaption {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #e5ded0;
   }
 
   #top .decay-story .feature-chapter > * {

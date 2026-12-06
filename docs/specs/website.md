@@ -55,7 +55,7 @@ Use this currently approved working thesis in the hero:
 
 > A small notes app. $10 for life.
 
-Ask whether thoughtful design and a little gamification can make large personal collections manageable without complex setup, compute-heavy infrastructure, or a subscription. Follow with “LivingNotes is an attempt to find out.”
+Ask whether thoughtful design and a little gamification can make large personal collections manageable without complex setup, compute-heavy infrastructure, or a subscription. Follow with “We built LivingNotes to find out.”
 
 This is the public direction being tested now, not a final or permanent slogan. Replace it only after Marco explicitly approves another public expression.
 
