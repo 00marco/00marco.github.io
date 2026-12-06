@@ -28,7 +28,7 @@ const socialImageURL = Astro.site
     {canonicalURL && <meta property="og:url" content={canonicalURL} />}
     <meta name="twitter:card" content="summary_large_image" />
     {canonicalURL && <link rel="canonical" href={canonicalURL} />}
-    <link rel="icon" href={SITE_ASSETS.favicon.src} type="image/svg+xml" />
+    <link rel="icon" href={SITE_ASSETS.favicon.src} type={SITE_ASSETS.favicon.type} />
     <title>{title}</title>
   </head>
   <body>

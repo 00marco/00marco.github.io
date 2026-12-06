@@ -91,7 +91,8 @@ export const SITE_ASSETS = {
     alt: "LivingNotes social sharing preview",
   },
   favicon: {
-    src: "/favicon.svg",
+    src: "/images/plants/livingnotes-plant-mark.png",
+    type: "image/png",
   },
 } as const;
 

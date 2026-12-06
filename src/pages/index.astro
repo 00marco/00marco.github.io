@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import PlantMark from "../components/PlantMark.astro";
+import { SITE_ASSETS } from "../config";
 
 const title = "LivingNotes | A small notes app for $10";
 const description = "A $10 research proposal: can thoughtful design and a little gamification make large personal collections manageable without complex infrastructure or a subscription?";
@@ -91,7 +91,7 @@ const plantFieldNames = Array.from(
 <BaseLayout {title} {description}>
   <header class="site-header shell">
     <a class="brand" href="#top" aria-label="LivingNotes home">
-      <span class="brand-mark"><PlantMark size={32} /></span>
+      <span class="brand-mark"><img src={SITE_ASSETS.favicon.src} width="32" height="33" alt="" /></span>
       <span>LivingNotes</span>
     </a>
     <a class="header-link" href="#idea">The idea</a>
@@ -239,7 +239,7 @@ const plantFieldNames = Array.from(
   </main>
 
   <footer class="site-footer shell">
-    <a class="brand footer-brand" href="#top"><PlantMark size={27} /><span>LivingNotes</span></a>
+    <a class="brand footer-brand" href="#top"><img src={SITE_ASSETS.favicon.src} width="27" height="28" alt="" /><span>LivingNotes</span></a>
     <nav class="footer-links" aria-label="Support and legal">
       <a href="/support/">Support</a>
       <a href="/terms/">Terms</a>
