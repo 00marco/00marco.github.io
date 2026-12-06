@@ -18,18 +18,15 @@ It should establish legitimacy, explain the current proposition in one scroll, a
 
 ## Current narrative
 
-Lead with the $10 permanent offer, introduce LivingNotes as a notes app with a built-in mini-game, and frame the benefit as a question the app is testing.
+Lead with the one-time $10 offer and frame the benefit as a question the app is testing.
 
 Explain the method in this order:
 
-1. Introduce the plant as the visual metaphor for a note.
-2. End the plant introduction’s body copy with “What can we do with that metaphor?” to lead into the three examples.
-3. Show how yellow leaves offer a quiet cue to revisit a note.
-4. Describe optional, hands-on mini-games for revisiting what you wrote. Leave the specific mechanics for people to discover in the app.
-5. Show how a grid and sections give plants familiar places.
-6. Close by asking whether thoughtful design, a consistent metaphor, and a few mini-games are enough to manage personal knowledge. Repeat the offer.
+1. Ask “How do you make a $10 notes app?” and explain the design challenge. Follow it with “Why gardening?” and the familiar cues the metaphor offers.
+2. Group three examples under “Here’s how the metaphor helps.” Lead with optional, hands-on mini-games, then show how yellow leaves spare readers a long list of reminders, and finish with spatial organization.
+3. Close with “Could this be enough?” Ask how far a familiar layout and a few mini-games can take someone keeping track of dozens of things. Frame LivingNotes as an ongoing experiment and invite readers to try it for $10 and share what they think.
 
-Keep the sections in a vertical sequence. On desktop, start with the description on the left and the visual on the right, then alternate sides for each feature section. On mobile, stack each description above its visual. Use one idea per section so the sequence can also work for listing and social carousels.
+Put the $10 design question and “Why gardening?” in one section, with a heading and body copy for each. Center “Here’s how the metaphor helps” above the three example rows in a separate section with a distinct background. Give each example its own subheading. On desktop, put the visual on the left and the description on the right in every example row. On mobile, stack each description above its visual.
 
 Do not add a generic replacement-comparison section to the current page. End by returning to how the proposed system intends to achieve the thesis.
 
@@ -56,11 +53,9 @@ The page may call the purchase a `$10 lifetime license` or `$10 permanent unlock
 
 Use this currently approved working thesis in the hero:
 
-> LivingNotes is a notes app with a built-in mini-game. It’s a small experiment: can a few playful design choices make it easier to keep track of dozens of things at once?
+> A small notes app. $10 for life.
 
-Follow it with:
-
-> Its modest scope and lightweight infrastructure make a low one-time price practical—not a temporary launch discount.
+Ask whether thoughtful design and a little gamification can make large personal collections manageable without complex setup, compute-heavy infrastructure, or a subscription. Follow with “LivingNotes is an attempt to find out.”
 
 This is the public direction being tested now, not a final or permanent slogan. Replace it only after Marco explicitly approves another public expression.
 
