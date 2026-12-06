@@ -22,11 +22,11 @@ Lead with the one-time $10 offer and frame the benefit as a question the app is 
 
 Explain the method in this order:
 
-1. Ask “How do you make a $10 notes app?” and explain the design challenge. Follow it with “Why gardening?” and the familiar cues the metaphor offers.
+1. Ask “How can it cost $10?” above two GIFs: overflowing checklists and a garden. Give each GIF one short caption and no individual heading.
 2. Group three examples under “Here’s how the metaphor helps.” Lead with optional, hands-on mini-games, then show how yellow leaves spare readers a long list of reminders, and finish with spatial organization.
 3. Close with “Could this be enough?” Ask how far a familiar layout and a few mini-games can take someone keeping track of dozens of things. Frame LivingNotes as an ongoing experiment and invite readers to try it for $10 and share what they think.
 
-Put the $10 design question and “Why gardening?” in one section, with a heading and body copy for each. Center “Here’s how the metaphor helps” above the three example rows in a separate section with a distinct background. Give each example its own subheading. On desktop, put the visual on the left and the description on the right in every example row. On mobile, stack each description above its visual.
+Use two columns for the intro GIFs on desktop and stack each GIF with its caption on mobile. Center “Here’s how the metaphor helps” above the three example rows in a separate section with a distinct background. Give each example its own subheading and one text block. On desktop, put the visual on the left and the description on the right in every example row. On mobile, stack each description above its visual.
 
 Do not add a generic replacement-comparison section to the current page. End by returning to how the proposed system intends to achieve the thesis.
 
@@ -39,6 +39,7 @@ Do not add a generic replacement-comparison section to the current page. End by 
 - Outside the hero, keep every landing-page section heading on one line at supported viewport widths. Fit the heading within its body copy column and keep it visibly larger than the paragraph text. Shorten the heading before reducing it below a readable size.
 - Use no more than two body paragraphs per section.
 - Use no more than two sentences per paragraph; prefer one when possible.
+- Aim for about 20 words of body copy per visual or example on all screen sizes. Let the animation show the steps. Keep research links in a compact disclosure.
 - Cut secondary ideas rather than compressing them into difficult sentences.
 
 ## Tone and claims
@@ -55,7 +56,7 @@ Use this currently approved working thesis in the hero:
 
 > A small notes app. $10 for life.
 
-Ask whether thoughtful design and a little gamification can make large personal collections manageable without complex setup, compute-heavy infrastructure, or a subscription. Follow with “We built LivingNotes to find out.”
+Ask whether a familiar layout and a few mini-games can help people keep track of dozens of things without needing a subscription. Follow with “We built LivingNotes to find out.”
 
 This is the public direction being tested now, not a final or permanent slogan. Replace it only after Marco explicitly approves another public expression.
 

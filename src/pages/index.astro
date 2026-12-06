@@ -103,7 +103,7 @@ const plantFieldNames = Array.from(
       <div class="halo halo-two" aria-hidden="true"></div>
       <div class="hero-copy reveal">
         <h1 id="hero-title">A small notes app.<br /><span>$10 for life.</span></h1>
-        <p class="lede">Can thoughtful design and a little gamification make large personal collections manageable—without complex setup, compute-heavy infrastructure, or a subscription?</p>
+        <p class="lede">Can a familiar layout and a few mini-games help you keep track of dozens of things without needing a subscription?</p>
         <p class="lede hero-answer">We built LivingNotes to find out.</p>
         <div class="hero-actions">
           <p class="launch-badge"><small>Coming soon · permanent unlock</small>$10 once</p>
@@ -111,38 +111,24 @@ const plantFieldNames = Array.from(
       </div>
     </section>
 
-    <section class="pitch-intro decay-story" id="idea" aria-label="From checklists to gardens">
+    <section class="pitch-intro decay-story" id="idea" aria-labelledby="price-title">
       <div class="shell pitch-intro-layout">
-        <div hidden>
-          <div class="decay-story-copy">
-            <h2 id="price-title">How do you make a $10 notes app?</h2>
-            <p>A notes app has to do more once you’re keeping track of dozens of things. We’re testing whether a familiar design and a few mini-games can make that manageable in an app simple enough to sell for $10 once.</p>
-          </div>
-          <div class="decay-story-copy">
-            <h2 id="plant-title">Why gardening?</h2>
-            <p>A good metaphor lets you start with something you already know. If you’re keeping track of dozens of things, the last thing you want is to learn a cockpit full of controls.</p>
-            <p>A garden is already a lot to keep track of, but a few familiar cues go a long way. You know where you planted things, you can see when leaves turn yellow, and there’s something you can do about it.</p>
-          </div>
-          </div>
+        <div class="pitch-intro-heading decay-story-copy">
+          <h2 id="price-title">How can it cost $10?</h2>
+        </div>
         <figure class="pitch-intro-visual">
           <picture>
             <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visual-system/sticky-note-checklists.gif" />
             <img src="/images/landing/visual-system/sticky-note-checklists.png" width="520" height="400" loading="lazy" alt="Overlapping sticky notes with long project checklists scrolling independently." />
           </picture>
-          <figcaption>
-            <p>With this much to keep track of, it’s reasonable to want to pay for something that sorts it all out for you, even if it’s a subscription.</p>
-            <p>But what if all you needed were a few mini-games and a well-thought-out design?</p>
-          </figcaption>
+          <figcaption>With this much to track, paying for help starts to make sense.</figcaption>
         </figure>
         <figure class="pitch-intro-visual">
           <picture>
             <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visible-change/named-garden-growth.gif" />
             <img src="/images/landing/visible-change/named-garden-growth.png" width="360" height="360" loading="lazy" alt="An empty grid fills with named plants that grow at different rates. Some slowly turn yellow and then green again." />
           </picture>
-          <figcaption>
-            <p>To make this work, we used gardening as a metaphor. Big plants mean bigger notes. Yellowing plants need attention.</p>
-            <p>The amount of information stays the same, but a few familiar cues go a long way.</p>
-          </figcaption>
+          <figcaption>We instead try gardening as the core metaphor to anchor mechanics into something well known.</figcaption>
         </figure>
       </div>
     </section>
@@ -155,24 +141,21 @@ const plantFieldNames = Array.from(
 
           <article class="feature-chapter" aria-labelledby="return-title">
             <div class="decay-story-copy">
-              <h3 id="return-title">We can make maintenance intuitive</h3>
-              <p>Regular review helps keep your notes from becoming overwhelming. Living plants also need regular care to stay healthy.</p>
-              <p>We’re testing mini-games that connect the two to make reviewing notes an easier habit to build. Nothing too complex, just tiny interactions that get you to take another look at what you wrote.</p>
+              <h3 id="return-title">Maintaining notes is just like gardening</h3>
+              <p>Your notes "decay" every once in a while. Tap and hold to fix and use that time to review.</p>
             </div>
             <figure class="feature-demo-figure">
               <picture class="feature-demo feature-demo-repair">
                 <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/games/note-decay-repair-loop.gif" />
                 <img src="/images/landing/games/note-decay-repair-loop.png" width="600" height="400" loading="lazy" alt="A pointing hand clears faded letters in a note as its plant turns green." />
               </picture>
-              <figcaption>For example: We mess up some of the letters. Tap and hold to fix them. Review the note along the way.</figcaption>
             </figure>
           </article>
 
           <article class="feature-chapter" aria-labelledby="repair-title">
             <div class="decay-story-copy">
-              <h3 id="repair-title">We can simplify notifications</h3>
-              <p>When you’re keeping track of 20 things, a reminder for each one turns into a list you have to scroll through just to figure out what’s worth a look.</p>
-              <p>In LivingNotes, the plants just act like real plants -- it's kinda obvious which ones need attention</p>
+              <h3 id="repair-title">Plant-inspired notification design</h3>
+              <p>Instead of a hundred notifications, just check which plants look unhealthy</p>
             </div>
             <picture class="feature-demo">
               <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visible-change/plant-color-wave.gif" />
@@ -182,10 +165,8 @@ const plantFieldNames = Array.from(
 
           <article class="feature-chapter" aria-labelledby="visible-time-title">
             <div class="decay-story-copy">
-              <h3 id="visible-time-title">We can organize notes spatially</h3>
-              <p>A study found that people retrieved saved pages faster from a spatial layout than from a conventional favorites list. <a href="https://www.microsoft.com/en-us/research/publication/data-mountain-using-spatial-memory-for-document-management/">Robertson et al., <cite>Data Mountain</cite></a></p>
-              <p>In LivingNotes, sections work like garden beds, with plants arranged in a grid.</p>
-              <p>Give each project or hobby its own spot so you know where to pick it back up.</p>
+              <h3 id="visible-time-title">Organizing notes is like landscaping</h3>
+              <p>Group plants into sections and move them around however you want.</p>
             </div>
             <picture class="feature-demo feature-demo-wide">
               <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/spatial-order/plant-grid-move.gif" />
@@ -198,9 +179,17 @@ const plantFieldNames = Array.from(
     <section class="product-section shell" aria-labelledby="inside-title">
       <div class="section-heading">
         <h2 id="inside-title">Could this be enough?</h2>
-        <p class="section-description">How far can a familiar layout and a few mini-games take you when you’re keeping track of dozens of things? LivingNotes is an ongoing experiment to find out.</p>
+        <p class="section-description">How far can thoughtful design and a few mini-games take you?</p>
         <p class="section-description">Try it for $10 and tell us what you think!</p>
         <p class="launch-badge launch-badge-light"><small>Coming soon · permanent unlock</small>$10 once</p>
+        <details class="section-description design-research">
+          <summary>Research behind the design</summary>
+          <ul>
+            <li><a href="https://doi.org/10.1007/s10648-019-09498-w">Gamification in learning</a></li>
+            <li><a href="https://www.sciencedirect.com/science/article/pii/S1071581902001258">Interface metaphors in information search</a></li>
+            <li><a href="https://www.microsoft.com/en-us/research/publication/data-mountain-using-spatial-memory-for-document-management/"><cite>Data Mountain</cite> and spatial memory</a></li>
+          </ul>
+        </details>
       </div>
 
       <div class="plant-field-window" role="img" aria-label="An expansive grid of LivingNotes plants continuing beyond the visible area">
@@ -3285,6 +3274,20 @@ const plantFieldNames = Array.from(
     align-items: start;
   }
 
+  #top .pitch-intro .pitch-intro-heading {
+    grid-column: 1 / -1;
+    max-width: none;
+    text-align: center;
+  }
+
+  .design-research {
+    font-size: 0.875rem;
+  }
+
+  .design-research summary {
+    cursor: pointer;
+  }
+
   .pitch-intro-visual {
     width: min(100%, 520px);
     margin: 0;
@@ -3315,6 +3318,7 @@ const plantFieldNames = Array.from(
     margin-top: 12px;
     line-height: 1.5;
     color: #e5ded0;
+    text-align: center;
   }
 
   .pitch-intro-visual figcaption p {
@@ -3457,5 +3461,8 @@ const plantFieldNames = Array.from(
   }
   #top .pitch-examples-heading h2 {
     font-size: clamp(1.1rem, 6.2cqi, 3.15rem);
+  }
+  .product-section .section-description a {
+    text-decoration: underline;
   }
 </style>
