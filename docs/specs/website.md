@@ -22,7 +22,7 @@ Lead with the one-time $10 offer and frame the benefit as a question the app is 
 
 Explain the method in this order:
 
-1. Ask “How can it cost $10?” above two GIFs: overflowing checklists and a garden. Give each GIF one short caption and no individual heading.
+1. Ask “How is that possible?” above two GIFs: overflowing checklists and a garden. Give each GIF one short caption and no individual heading.
 2. Group three examples under “Here’s how the metaphor helps.” Lead with optional, hands-on mini-games, then show how yellow leaves spare readers a long list of reminders, and finish with spatial organization.
 3. Close with “Could this be enough?” Ask how far a familiar layout and a few mini-games can take someone keeping track of dozens of things. Frame LivingNotes as an ongoing experiment and invite readers to try it for $10 and share what they think.
 
@@ -49,6 +49,8 @@ The research framing should feel casual, honest, and curious rather than formal 
 Explain features through the reason each one exists. State concrete behavior, label hypotheses as hypotheses, and follow the claim rules in the [brand specification](brand.md).
 
 ## Current working hero and offer
+
+Name iPhone, iPad, and Mac in visible hero copy and show the app on all three in the device carousel.
 
 The page may call the purchase a `$10 lifetime license` or `$10 permanent unlock`, provided it does not promise perpetual updates, compatibility, support, or hosted services.
 

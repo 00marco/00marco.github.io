@@ -98,15 +98,38 @@ const plantFieldNames = Array.from(
   </header>
 
   <main id="top">
-    <section class="hero hero-centered shell" aria-labelledby="hero-title">
-      <div class="halo halo-one" aria-hidden="true"></div>
-      <div class="halo halo-two" aria-hidden="true"></div>
+    <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy reveal">
         <h1 id="hero-title">A small notes app.<br /><span>$10 for life.</span></h1>
         <p class="lede">Can a familiar layout and a few mini-games help you keep track of dozens of things without needing a subscription?</p>
         <p class="lede hero-answer">We built LivingNotes to find out.</p>
         <div class="hero-actions">
-          <p class="launch-badge"><small>Coming soon · permanent unlock</small>$10 once</p>
+          <p class="launch-badge"><small>Coming soon to iPhone, iPad, and Mac</small></p>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="halo halo-one" aria-hidden="true"></div>
+        <div class="halo halo-two" aria-hidden="true"></div>
+        <div class="hero-carousel" data-hero-carousel aria-roledescription="carousel" aria-label="LivingNotes across devices">
+          <div class="hero-carousel-viewport">
+            <figure class="hero-slide hero-phone-shot is-active" data-hero-slide aria-label="1 of 3: iPhone" aria-hidden="false">
+              <img src={SITE_ASSETS.heroPhone.src} alt={SITE_ASSETS.heroPhone.alt} width={SITE_ASSETS.heroPhone.width} height={SITE_ASSETS.heroPhone.height} fetchpriority="high" />
+            </figure>
+            <figure class="hero-slide hero-ipad-shot" data-hero-slide aria-label="2 of 3: iPad" aria-hidden="true">
+              <img src={SITE_ASSETS.heroTablet.src} alt={SITE_ASSETS.heroTablet.alt} width={SITE_ASSETS.heroTablet.width} height={SITE_ASSETS.heroTablet.height} decoding="async" />
+            </figure>
+            <figure class="hero-slide hero-mac-shot" data-hero-slide aria-label="3 of 3: Mac" aria-hidden="true">
+              <div class="macbook-screen">
+                <img src={SITE_ASSETS.heroMac.src} alt={SITE_ASSETS.heroMac.alt} width={SITE_ASSETS.heroMac.width} height={SITE_ASSETS.heroMac.height} decoding="async" />
+              </div>
+              <span class="macbook-base" aria-hidden="true"></span>
+            </figure>
+          </div>
+          <div class="hero-carousel-controls" aria-label="Choose a device">
+            <button type="button" class="hero-carousel-dot is-active" data-hero-dot aria-label="Show LivingNotes on iPhone" aria-current="true"><span>iPhone</span></button>
+            <button type="button" class="hero-carousel-dot" data-hero-dot aria-label="Show LivingNotes on iPad"><span>iPad</span></button>
+            <button type="button" class="hero-carousel-dot" data-hero-dot aria-label="Show LivingNotes on Mac"><span>Mac</span></button>
+          </div>
         </div>
       </div>
     </section>
@@ -114,19 +137,19 @@ const plantFieldNames = Array.from(
     <section class="pitch-intro decay-story" id="idea" aria-labelledby="price-title">
       <div class="shell pitch-intro-layout">
         <div class="pitch-intro-heading decay-story-copy">
-          <h2 id="price-title">How can it cost $10?</h2>
+          <h2 id="price-title">How is that possible?</h2>
         </div>
         <figure class="pitch-intro-visual">
           <picture>
             <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visual-system/sticky-note-checklists.gif" />
-            <img src="/images/landing/visual-system/sticky-note-checklists.png" width="520" height="400" loading="lazy" alt="Overlapping sticky notes with long project checklists scrolling independently." />
+            <img src="/images/landing/visual-system/sticky-note-checklists.png" width="520" height="400" loading="lazy" alt="Overlapping consulting checklists for workshops, project kickoffs, proposals, and more." />
           </picture>
           <figcaption>With this much to track, paying for help starts to make sense.</figcaption>
         </figure>
         <figure class="pitch-intro-visual">
           <picture>
             <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visible-change/named-garden-growth.gif" />
-            <img src="/images/landing/visible-change/named-garden-growth.png" width="360" height="360" loading="lazy" alt="An empty grid fills with named plants that grow at different rates. Some slowly turn yellow and then green again." />
+            <img src="/images/landing/visible-change/named-garden-growth.png" width="360" height="360" loading="lazy" alt="Plants named for consulting topics such as proposals and workshops fill the grid. Some turn yellow and then green again." />
           </picture>
           <figcaption>We instead try gardening as the core metaphor to anchor mechanics into something well known.</figcaption>
         </figure>
@@ -147,7 +170,7 @@ const plantFieldNames = Array.from(
             <figure class="feature-demo-figure">
               <picture class="feature-demo feature-demo-repair">
                 <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/games/note-decay-repair-loop.gif" />
-                <img src="/images/landing/games/note-decay-repair-loop.png" width="600" height="400" loading="lazy" alt="A pointing hand clears faded letters in a note as its plant turns green." />
+                <img src="/images/landing/games/note-decay-repair-loop.png" width="600" height="400" loading="lazy" alt="A pointing hand repairs letters in a note of takeaways from a talk as its plant turns green." />
               </picture>
             </figure>
           </article>
@@ -159,7 +182,7 @@ const plantFieldNames = Array.from(
             </div>
             <picture class="feature-demo">
               <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visible-change/plant-color-wave.gif" />
-              <img src="/images/landing/visible-change/plant-color-wave.png" width="360" height="360" loading="lazy" alt="Yellow leaves spread from the center of a five-by-five plant grid, then return to green from the outside in." />
+              <img src="/images/landing/visible-change/plant-color-wave.png" width="360" height="360" loading="lazy" alt="Plants in a grid turn yellow from the center outward, then green again." />
             </picture>
           </article>
 
@@ -170,7 +193,7 @@ const plantFieldNames = Array.from(
             </div>
             <picture class="feature-demo feature-demo-wide">
               <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/spatial-order/plant-grid-move.gif" />
-              <img src="/images/landing/spatial-order/plant-grid-move.png" width="520" height="310" loading="lazy" alt="A pointing hand moves a plant between two three-by-three sections, from Ideas into an empty spot in Projects." />
+              <img src="/images/landing/spatial-order/plant-grid-move.png" width="520" height="310" loading="lazy" alt="A pointing hand moves a plant from Workshop ideas into an empty spot in Project prep." />
             </picture>
           </article>
         </div>
@@ -180,8 +203,7 @@ const plantFieldNames = Array.from(
       <div class="section-heading">
         <h2 id="inside-title">Could this be enough?</h2>
         <p class="section-description">How far can thoughtful design and a few mini-games take you?</p>
-        <p class="section-description">Try it for $10 and tell us what you think!</p>
-        <p class="launch-badge launch-badge-light"><small>Coming soon · permanent unlock</small>$10 once</p>
+        <p class="launch-badge launch-badge-light"><small>Coming soon · permanent unlock</small></p>
         <details class="section-description design-research">
           <summary>Research behind the design</summary>
           <ul>
@@ -3254,7 +3276,10 @@ const plantFieldNames = Array.from(
   }
   #top .pitch-intro {
     padding-block: clamp(36px, 7vw, 88px);
-    background: #292621;
+    background:
+      radial-gradient(ellipse 48% 60% at 23% 48%, rgba(168, 113, 56, 0.22), transparent 80%),
+      radial-gradient(ellipse 46% 60% at 77% 48%, rgba(112, 148, 103, 0.2), transparent 80%),
+      linear-gradient(155deg, #292621, #1e201d);
     color: #f8f5ed;
   }
 
@@ -3337,8 +3362,26 @@ const plantFieldNames = Array.from(
 
   .pitch-examples {
     padding-block: clamp(28px, 5vw, 64px);
-    background: #26352d;
+    background:
+      radial-gradient(ellipse 48% 38% at 18% 25%, rgba(132, 161, 115, 0.13), transparent 80%),
+      radial-gradient(ellipse 48% 38% at 22% 80%, rgba(154, 136, 87, 0.08), transparent 80%),
+      linear-gradient(155deg, #2b3c31, #202e27 72%);
     color: #f8f5ed;
+  }
+
+  .pitch-intro-visual picture img,
+  .pitch-examples .feature-demo img {
+    filter: drop-shadow(0 12px 18px rgba(12, 18, 13, 0.34));
+  }
+
+  @media (max-width: 900px) {
+    #top .pitch-intro {
+      background:
+        radial-gradient(ellipse 95% 34% at 50% 25%, rgba(168, 113, 56, 0.18), transparent 80%),
+        radial-gradient(ellipse 95% 34% at 50% 72%, rgba(112, 148, 103, 0.16), transparent 80%),
+        linear-gradient(155deg, #292621, #1e201d);
+    }
+
   }
 
   #top :is(.pitch-intro, .pitch-examples) .decay-story-copy :is(h2, h3, p, a) {
@@ -3387,9 +3430,6 @@ const plantFieldNames = Array.from(
     aspect-ratio: 1;
     justify-self: center;
     place-items: center;
-    overflow: hidden;
-    border-radius: 16px;
-    background: #242629;
   }
 
   .feature-demo img {
@@ -3407,8 +3447,6 @@ const plantFieldNames = Array.from(
   .feature-demo-repair {
     width: 100%;
     aspect-ratio: 3 / 2;
-    background: transparent;
-    border-radius: 0;
   }
 
   .feature-demo-figure {
