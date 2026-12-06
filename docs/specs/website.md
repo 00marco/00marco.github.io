@@ -56,7 +56,7 @@ The page may call the purchase a `$10 lifetime license` or `$10 permanent unlock
 
 Use this currently approved working thesis in the hero:
 
-> A small notes app. $10 for life.
+> Gamified notes. $10 for life
 
 Ask whether a familiar layout and a few mini-games can help people keep track of dozens of things without needing a subscription. Follow with “We built LivingNotes to find out.”
 
