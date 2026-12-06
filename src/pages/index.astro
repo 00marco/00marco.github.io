@@ -140,9 +140,15 @@ const plantFieldNames = Array.from(
           <h2 id="price-title">How is that possible?</h2>
         </div>
         <figure class="pitch-intro-visual">
+          <template>
+            <picture>
+              <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visual-system/sticky-note-checklists.gif" />
+              <img src="/images/landing/visual-system/sticky-note-checklists.png" width="520" height="400" loading="lazy" alt="Overlapping checklists for talk notes, teaching notes, project ideas, and more." />
+            </picture>
+          </template>
           <picture>
-            <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visual-system/sticky-note-checklists.gif" />
-            <img src="/images/landing/visual-system/sticky-note-checklists.png" width="520" height="400" loading="lazy" alt="Overlapping checklists for talk notes, teaching notes, project ideas, and more." />
+            <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visual-system/notes-overload-loop.gif" />
+            <img src="/images/landing/visual-system/notes-overload-loop.png" width="520" height="400" loading="lazy" alt="A long list scrolls down and back in a notes app, opening a different full note in the preview pane as the selection moves." />
           </picture>
           <figcaption>With this much to track, subscriptions don't feel so bad</figcaption>
         </figure>
@@ -170,7 +176,7 @@ const plantFieldNames = Array.from(
             <figure class="feature-demo-figure">
               <picture class="feature-demo feature-demo-repair">
                 <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/games/note-decay-repair-loop.gif" />
-                <img src="/images/landing/games/note-decay-repair-loop.png" width="600" height="400" loading="lazy" alt="A pointing hand repairs letters in a note of takeaways from a talk as its plant turns green." />
+                <img src="/images/landing/games/note-decay-repair-loop.png" width="600" height="442" loading="lazy" alt="Three note cards slide into view one at a time. A hand repairs letters on each, and the plant turns fully green after the last repair." />
               </picture>
             </figure>
           </article>
@@ -3446,7 +3452,7 @@ const plantFieldNames = Array.from(
 
   .feature-demo-repair {
     width: 100%;
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 600 / 442;
   }
 
   .feature-demo-figure {
