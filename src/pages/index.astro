@@ -703,12 +703,12 @@ const plantFieldNames = Array.from(
     overflow: hidden;
     background: #050606;
     border: solid #050606;
-    box-shadow: 0 24px 45px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 0 1px rgba(203, 215, 205, 0.35), 0 24px 45px rgba(0, 0, 0, 0.4);
   }
 
   .hero-ipad-shot {
     width: min(96%, 640px);
-    border-width: 3px;
+    border-width: 9px;
     border-radius: 18px;
   }
 
@@ -717,7 +717,7 @@ const plantFieldNames = Array.from(
     width: auto;
     height: min(94%, 490px);
     aspect-ratio: 1206 / 2622;
-    border-width: 3px;
+    border-width: 7px;
     border-radius: 28px;
   }
 
@@ -1776,8 +1776,13 @@ const plantFieldNames = Array.from(
       width: min(96%, 520px);
     }
 
+    .hero-ipad-shot {
+      border-width: 7px;
+    }
+
     .hero-phone-shot {
       height: min(94%, 370px);
+      border-width: 5px;
     }
 
     .halo-one {
