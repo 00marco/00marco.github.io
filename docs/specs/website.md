@@ -23,10 +23,10 @@ Lead with the one-time $10 offer and frame the benefit as a question the app is 
 Explain the method in this order:
 
 1. Ask “How is that possible?” above two GIFs: overflowing checklists and a garden. Give each GIF one short caption and no individual heading.
-2. Group three examples under “Here’s how the metaphor helps.” Lead with optional, hands-on mini-games, then show how yellow leaves spare readers a long list of reminders, and finish with spatial organization.
+2. Group three examples under “Here's how it works.” Lead with optional, hands-on mini-games, then show how yellow leaves spare readers a long list of reminders, and finish with spatial organization.
 3. Close with “Could this be enough?” Ask how far a familiar layout and a few mini-games can take someone keeping track of dozens of things. Frame LivingNotes as an ongoing experiment and invite readers to try it for $10 and share what they think.
 
-Use two columns for the intro GIFs on desktop and stack each GIF with its caption on mobile. Center “Here’s how the metaphor helps” above the three example rows in a separate section with a distinct background. Give each example its own subheading and one text block. On desktop, put the visual on the left and the description on the right in every example row. On mobile, stack each description above its visual.
+Use two columns for the intro GIFs on desktop and stack each GIF with its caption on mobile. Center “Here's how it works” above the three example rows in a separate section with a distinct background. Give each example its own subheading and one text block. On desktop, put the visual on the left and the description on the right in every example row. On mobile, stack each description above its visual.
 
 Do not add a generic replacement-comparison section to the current page. End by returning to how the proposed system intends to achieve the thesis.
 
