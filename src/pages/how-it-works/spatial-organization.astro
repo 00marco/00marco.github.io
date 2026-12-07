@@ -1,0 +1,26 @@
+---
+import ContentLayout from "../../layouts/ContentLayout.astro";
+import FeatureDemo from "../../components/FeatureDemo.astro";
+---
+
+<ContentLayout title="Spatial organization — LivingNotes" heading="Give each topic a place" description="How sections and plants organize notes in LivingNotes." intro="Sections work like garden beds. Each plant holds related notes and has a spot in the grid." compact>
+  <FeatureDemo asset="/images/landing/spatial-order/plant-grid-move" width={520} height={310} alt="A hand moves a plant from Ideas to try into Current projects." />
+  <section>
+    <h2>Arrange it your way</h2>
+    <p>Start with sections that make sense to you, such as Reading, Projects, and Ideas. Move a plant into an open spot in another section when its topic fits better there.</p>
+  </section>
+  <section>
+    <h2>Come back to a familiar layout</h2>
+    <p>Plants stay where you put them. An idea can sit in the same spot until you need it, and leaf color gives you a way to notice change without rearranging the grid.</p>
+  </section>
+  <section aria-labelledby="research">
+    <h2 id="research">Research behind the design</h2>
+    <h3><a href="https://www.microsoft.com/en-us/research/publication/data-mountain-using-spatial-memory-for-document-management/">Data Mountain</a></h3>
+    <p>Participants found saved pages faster in a spatial interface than in a conventional favorites list. That motivates keeping plants in stable spots so their locations can become familiar.</p>
+    <h3><a href="https://homepages.cwi.nl/~steven/sigchi/bulletin/1995.3/barreau.html">Finding and Reminding</a></h3>
+    <p>Barreau and Nardi distinguish looking for a file from being reminded of it by seeing where it sits. The garden is designed to support both: you can go straight to a known plant or notice one you’d forgotten.</p>
+    <h3><a href="https://www.sciencedirect.com/science/article/pii/S1071581902001258">Structural Cues from Multiple Metaphors</a></h3>
+    <p>Hsu and Schwen found that metaphor cues helped participants answer questions faster and more accurately in their hypertext tasks. Garden beds give LivingNotes a familiar way to explain sections. Whether that carries over to large personal collections is still an open question.</p>
+  </section>
+  <section><p><a href="/#examples-title">Back to how it works</a></p></section>
+</ContentLayout>

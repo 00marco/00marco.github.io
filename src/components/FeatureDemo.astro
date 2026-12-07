@@ -1,0 +1,23 @@
+---
+const { asset, alt, width, height } = Astro.props;
+---
+
+<picture class="feature-detail-demo">
+  <source media="(prefers-reduced-motion: no-preference)" srcset={`${asset}.gif`} />
+  <img src={`${asset}.png`} {alt} {width} {height} />
+</picture>
+
+<style>
+  .feature-detail-demo {
+    display: block;
+    margin: 0 auto 32px;
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+</style>

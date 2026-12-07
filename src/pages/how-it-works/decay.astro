@@ -1,0 +1,25 @@
+---
+import ContentLayout from "../../layouts/ContentLayout.astro";
+import FeatureDemo from "../../components/FeatureDemo.astro";
+---
+
+<ContentLayout title="Note Decay — LivingNotes" heading="A reason to reread" description="How the LivingNotes Decay mini-game works." intro="Decay gives you a small reason to look at an old note again." compact>
+  <FeatureDemo asset="/images/landing/games/note-decay-repair-loop" width={600} height={442} alt="Three note cards slide past as letters are repaired. The plant turns green after the last repair." />
+  <section>
+    <h2>Tap and hold to repair</h2>
+    <p>As a note sits, some letters change appearance. Tap and hold a changed letter to restore how it looks. Your original writing stays intact, and playing is optional.</p>
+  </section>
+  <section>
+    <h2>More writing, more decay</h2>
+    <p>Decay scales with note size. The idea is to make a growing collection feel worth reviewing before it becomes a pile you rarely open.</p>
+    <p>We’re testing whether a brief interaction can make it easier to return to what you wrote. What you review and keep is up to you.</p>
+  </section>
+  <section aria-labelledby="research">
+    <h2 id="research">Research behind the design</h2>
+    <h3><a href="https://doi.org/10.1007/s10648-019-09498-w">The Gamification of Learning</a></h3>
+    <p>Sailer and Homner found small average benefits across learning studies, with less stable results for motivation and behavior. That gives us a reason to test whether an optional repair interaction makes people more likely to reread their own notes.</p>
+    <h3><a href="https://doi.org/10.1126/science.1152408">The Critical Importance of Retrieval for Learning</a></h3>
+    <p>Karpicke and Roediger found that recalling vocabulary improved later recall more than restudying it in their experiment. Repairing visible letters doesn’t require that same kind of recall, so the immediate question for Decay is whether people spend time with the note.</p>
+  </section>
+  <section><p><a href="/#examples-title">Back to how it works</a></p></section>
+</ContentLayout>

@@ -1,0 +1,25 @@
+---
+import ContentLayout from "../../layouts/ContentLayout.astro";
+import FeatureDemo from "../../components/FeatureDemo.astro";
+---
+
+<ContentLayout title="Plant-inspired notifications — LivingNotes" heading="A cue you can glance at" description="How LivingNotes uses plant color as a quiet cue." intro="Open a section and see which plants might be worth another look." compact>
+  <FeatureDemo asset="/images/landing/visible-change/plant-color-wave" width={360} height={360} alt="Yellow leaves spread outward across a grid of plants before returning to green." />
+  <section>
+    <h2>Let the leaves tell you</h2>
+    <p>As notes sit, a plant’s leaves can turn yellow. The cue is already in the grid when you open the app, so you can notice an older topic alongside the ones you’re working on now.</p>
+    <p>A yellow plant is an invitation to revisit something when it suits you.</p>
+  </section>
+  <section aria-labelledby="research">
+    <h2 id="research">Research behind the design</h2>
+    <h3><a href="https://calmtech.com/papers/designing-calm-technology">Designing Calm Technology</a></h3>
+    <p>Weiser and Brown describe cues that stay at the edge of attention until they matter. Leaf color applies that idea inside the app: the cue is there when you look at the grid.</p>
+    <h3><a href="https://www.microsoft.com/en-us/research/publication/notifications-and-awareness-a-field-study-of-alert-usage-and-preferences/">Notifications and Awareness</a></h3>
+    <p>Iqbal and Horvitz studied how people trade interruptions for awareness of workplace email. Our design question is whether a visible cue provides enough awareness for notes that aren’t urgent.</p>
+    <h3><a href="https://doi.org/10.1145/2628363.2628364">An In-Situ Study of Mobile Phone Notifications</a></h3>
+    <p>Pielot and colleagues observed how people received and responded to alerts in everyday phone use. That’s a reason to judge leaf color by whether people notice what matters, alongside how often they’re interrupted.</p>
+    <h3><a href="https://doi.org/10.1016/j.chb.2019.07.016">Batching Smartphone Notifications</a></h3>
+    <p>Fitz and colleagues compared different alert schedules in a field experiment. A scheduled digest is a useful comparison for a cue that waits until you open the app.</p>
+  </section>
+  <section><p><a href="/#examples-title">Back to how it works</a></p></section>
+</ContentLayout>

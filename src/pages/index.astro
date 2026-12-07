@@ -172,6 +172,7 @@ const plantFieldNames = Array.from(
             <div class="decay-story-copy">
               <h3 id="return-title">Maintaining notes is just like gardening</h3>
               <p>Your notes "decay" every once in a while. Tap and hold to fix and use that time to review. To discourage overload, decay scales with note size.</p>
+              <a class="feature-more" href="/how-it-works/decay/" aria-label="More about note Decay">More <span aria-hidden="true">→</span></a>
             </div>
             <figure class="feature-demo-figure">
               <picture class="feature-demo feature-demo-repair">
@@ -185,6 +186,7 @@ const plantFieldNames = Array.from(
             <div class="decay-story-copy">
               <h3 id="repair-title">Plant-inspired notification design</h3>
               <p>Instead of a hundred notifications, just check which plants look unhealthy</p>
+              <a class="feature-more" href="/how-it-works/plant-colors/" aria-label="More about plant-inspired notifications">More <span aria-hidden="true">→</span></a>
             </div>
             <picture class="feature-demo">
               <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visible-change/plant-color-wave.gif" />
@@ -196,6 +198,7 @@ const plantFieldNames = Array.from(
             <div class="decay-story-copy">
               <h3 id="visible-time-title">Organizing notes is like landscaping</h3>
               <p>Group plants into sections and move them around however you want.</p>
+              <a class="feature-more" href="/how-it-works/spatial-organization/" aria-label="More about spatial organization">More <span aria-hidden="true">→</span></a>
             </div>
             <picture class="feature-demo feature-demo-wide">
               <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/spatial-order/plant-grid-move.gif" />
@@ -213,9 +216,9 @@ const plantFieldNames = Array.from(
         <details class="section-description design-research">
           <summary>Research behind the design</summary>
           <ul>
-            <li><a href="https://doi.org/10.1007/s10648-019-09498-w">Gamification in learning</a></li>
-            <li><a href="https://www.sciencedirect.com/science/article/pii/S1071581902001258">Interface metaphors in information search</a></li>
-            <li><a href="https://www.microsoft.com/en-us/research/publication/data-mountain-using-spatial-memory-for-document-management/"><cite>Data Mountain</cite> and spatial memory</a></li>
+            <li><a href="/how-it-works/decay/#research">Decay and revisiting notes</a></li>
+            <li><a href="/how-it-works/plant-colors/#research">Plant colors and quiet cues</a></li>
+            <li><a href="/how-it-works/spatial-organization/#research">Spatial layout and familiar places</a></li>
           </ul>
         </details>
       </div>
@@ -3541,5 +3544,21 @@ const plantFieldNames = Array.from(
   }
   .product-section .section-description a {
     text-decoration: underline;
+  }
+  #top .pitch-examples .decay-story-copy .feature-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-height: 44px;
+    margin-top: 16px;
+    padding-inline: 16px;
+    border: 1px solid rgba(248, 245, 237, 0.45);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+
+  #top .pitch-examples .feature-more:is(:hover, :focus-visible) {
+    background: rgba(248, 245, 237, 0.12);
   }
 </style>
