@@ -15,12 +15,23 @@ import FeatureDemo from "../../components/FeatureDemo.astro";
   </section>
   <section aria-labelledby="research">
     <h2 id="research">Research behind the design</h2>
+    <h3><a href="https://www.sciencedirect.com/science/article/pii/S0953543810000986">Efficient Electronic Navigation: A Metaphorical Question?</a></h3>
+    <p>In this web navigation experiment, how familiar the metaphor felt mattered more than whether it was spatial. That’s why LivingNotes uses garden beds to show what belongs together. We want to see whether that grouping makes sense the first time you open the app.</p>
+    <h3><a href="https://pages.ucsd.edu/~jalevin/TTA/Papers/Lin-Levin/Lin-Levin-Expt1.html">Comparing Book, Note-Card, and Map Interfaces</a></h3>
+    <p>Lin and Levin found that the map led to fewer errors on one type of search task. The fit between the task and the metaphor matters. In LivingNotes, the grid gives you places to browse when you roughly remember where a topic lives.</p>
     <h3><a href="https://www.microsoft.com/en-us/research/publication/data-mountain-using-spatial-memory-for-document-management/">Data Mountain</a></h3>
     <p>Participants found saved pages faster in a spatial interface than in a conventional favorites list. That motivates keeping plants in stable spots so their locations can become familiar.</p>
     <h3><a href="https://homepages.cwi.nl/~steven/sigchi/bulletin/1995.3/barreau.html">Finding and Reminding</a></h3>
     <p>Barreau and Nardi distinguish looking for a file from being reminded of it by seeing where it sits. The garden is designed to support both: you can go straight to a known plant or notice one you’d forgotten.</p>
     <h3><a href="https://www.sciencedirect.com/science/article/pii/S1071581902001258">Structural Cues from Multiple Metaphors</a></h3>
     <p>Hsu and Schwen found that metaphor cues helped participants answer questions faster and more accurately in their hypertext tasks. Garden beds give LivingNotes a familiar way to explain sections. Whether that carries over to large personal collections is still an open question.</p>
+    <h3>Limits and alternative explanations</h3>
+    <p><a href="https://doi.org/10.1145/5401.5405">The Spatial Metaphor for User Interfaces</a>. Jones and Dumais found that location-only filing became less accurate than name-based filing as the number of objects grew. That is a direct counterpoint to the spatial advantage found in Data Mountain. It makes larger collections and named lookup important comparisons for LivingNotes.</p>
+    <p><a href="https://www.sciencedirect.com/science/article/pii/S1071581904000096">Evaluating Spatial Memory in Two and Three Dimensions</a>. Cockburn and McKenzie studied spatial retrieval across display dimensions. This helps separate the question of whether stable locations help from whether a layout needs to resemble a three-dimensional physical space.</p>
+    <p><a href="https://www.tandfonline.com/doi/full/10.1080/0144929X.2025.2560551">How Helpful Is It to Organize Personal Information by Activity?</a>. A prescribed activity-based scheme wasn’t preferred to free-form organization, although most free-form designs still used activities at higher levels. LivingNotes gives people a structure to start with and lets them decide what their sections mean. Whether that saves setup time remains untested.</p>
+    <p><a href="https://homepages.cwi.nl/~steven/sigchi/bulletin/1997.1/nardi.html">Finding and Reminding Revisited</a>. Nardi and Barreau revisit the debate over location-based finding and richer forms of retrieval. The implication for LivingNotes is to test browsing and unexpected rediscovery separately from finding a specific note.</p>
+    <h3>What we’d test</h3>
+    <p>Compare the named grid with a searchable list and a configurable workspace. Measure setup time, finding an older note, and voluntary return visits separately.</p>
   </section>
   <section><p><a href="/#examples-title">Back to how it works</a></p></section>
 </ContentLayout>

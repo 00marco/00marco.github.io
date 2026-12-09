@@ -168,11 +168,25 @@ const plantFieldNames = Array.from(
             <h2 id="examples-title">Here's how it works</h2>
           </div>
 
+          <article class="feature-chapter" aria-labelledby="decay-scale-title">
+            <div class="decay-story-copy">
+              <h3 id="decay-scale-title">A soft limit on writing</h3>
+              <p>Keeping too much can make it harder to see what matters. Here we implement a soft penalty we call Decay</p>
+              <p>You can still write as much as you want -- there'll just be a slight pressure to nudge you into keeping things focused</p>
+              <a hidden class="feature-more" href="/how-it-works/decay-scaling/" aria-label="More about how Decay scales">More <span aria-hidden="true">→</span></a>
+            </div>
+            <picture class="feature-demo feature-demo-scale">
+              <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/games/note-decay-scale.gif" />
+              <img src="/images/landing/games/note-decay-scale.png" width="520" height="400" loading="lazy" alt="Typing speeds up as a note grows and the Decay meter rises to ten. Ten letters change, and the note scrolls back up to show them." />
+            </picture>
+          </article>
+
           <article class="feature-chapter" aria-labelledby="return-title">
             <div class="decay-story-copy">
-              <h3 id="return-title">Maintaining notes is just like gardening</h3>
-              <p>Your notes "decay" every once in a while. Tap and hold to fix and use that time to review. To discourage overload, decay scales with note size.</p>
-              <a class="feature-more" href="/how-it-works/decay/" aria-label="More about note Decay">More <span aria-hidden="true">→</span></a>
+              <h3 id="return-title">Make reviewing notes more engaging</h3>
+              <p>Tap and hold to clear Decay -- in the process, you'll inevitably end up reviewing your old notes.</p>
+              <p>When you're done (or while you're doing it), you can decide if you still want to keep that note around or not.</p>
+              <a hidden class="feature-more" href="/how-it-works/decay/" aria-label="More about note Decay">More <span aria-hidden="true">→</span></a>
             </div>
             <figure class="feature-demo-figure">
               <picture class="feature-demo feature-demo-repair">
@@ -182,23 +196,11 @@ const plantFieldNames = Array.from(
             </figure>
           </article>
 
-          <article class="feature-chapter" aria-labelledby="repair-title">
-            <div class="decay-story-copy">
-              <h3 id="repair-title">Plant-inspired notification design</h3>
-              <p>Instead of a hundred notifications, just check which plants look unhealthy</p>
-              <a class="feature-more" href="/how-it-works/plant-colors/" aria-label="More about plant-inspired notifications">More <span aria-hidden="true">→</span></a>
-            </div>
-            <picture class="feature-demo">
-              <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/visible-change/plant-color-wave.gif" />
-              <img src="/images/landing/visible-change/plant-color-wave.png" width="360" height="360" loading="lazy" alt="Plants in a grid turn yellow from the center outward, then green again." />
-            </picture>
-          </article>
-
           <article class="feature-chapter" aria-labelledby="visible-time-title">
             <div class="decay-story-copy">
-              <h3 id="visible-time-title">Organizing notes is like landscaping</h3>
-              <p>Group plants into sections and move them around however you want.</p>
-              <a class="feature-more" href="/how-it-works/spatial-organization/" aria-label="More about spatial organization">More <span aria-hidden="true">→</span></a>
+              <h3 id="visible-time-title">Remember where things live</h3>
+              <p>A familiar spot can make something easier to find again. In LivingNotes, you arrange your notes like plants in a garden, and they stay where you put them.</p>
+              <a hidden class="feature-more" href="/how-it-works/spatial-organization/" aria-label="More about spatial organization">More <span aria-hidden="true">→</span></a>
             </div>
             <picture class="feature-demo feature-demo-wide">
               <source media="(prefers-reduced-motion: no-preference)" srcset="/images/landing/spatial-order/plant-grid-move.gif" />
@@ -3545,7 +3547,7 @@ const plantFieldNames = Array.from(
   .product-section .section-description a {
     text-decoration: underline;
   }
-  #top .pitch-examples .decay-story-copy .feature-more {
+  #top .pitch-examples .decay-story-copy .feature-more:not([hidden]) {
     display: inline-flex;
     align-items: center;
     gap: 0.55rem;
@@ -3560,5 +3562,9 @@ const plantFieldNames = Array.from(
 
   #top .pitch-examples .feature-more:is(:hover, :focus-visible) {
     background: rgba(248, 245, 237, 0.12);
+  }
+  .feature-demo-scale {
+    width: min(100%, 480px);
+    aspect-ratio: 13 / 10;
   }
 </style>

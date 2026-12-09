@@ -1,0 +1,17 @@
+---
+import ContentLayout from "../../layouts/ContentLayout.astro";
+import FeatureDemo from "../../components/FeatureDemo.astro";
+---
+
+<ContentLayout title="A soft limit on writing — LivingNotes" heading="A soft limit on writing" description="How LivingNotes scales Decay with note length." intro="Larger notes collect more Decay each time. It’s a small nudge to keep each note focused." compact>
+  <FeatureDemo asset="/images/landing/games/note-decay-scale" width={520} height={400} alt="As a note grows, the meter rises to ten letters affected. A Decay event highlights those letters, and the note scrolls back to the top." />
+  <section>
+    <h2>What changes as you write</h2>
+    <p>The meter in the demo shows how many letters can change in one Decay event. A longer note can have more affected letters when Decay happens.</p>
+  </section>
+  <section>
+    <h2>Keep what you need</h2>
+    <p>Decay changes how letters look. Your writing stays intact, and playing the repair mini-game is optional. You can use another card whenever you need more room.</p>
+  </section>
+  <section><p><a href="/#decay-scale-title">Back to how it works</a></p></section>
+</ContentLayout>
