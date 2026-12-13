@@ -18,12 +18,12 @@ It should establish legitimacy, explain the current proposition in one scroll, a
 
 ## Current narrative
 
-Lead with the one-time $10 offer and frame the benefit as a question the app is testing.
+Lead with the idea that a quick note can grow into part of a body of work. Introduce the mini-game as a reason to revisit notes, and show the one-time $10 offer in the hero.
 
 Explain the method in this order:
 
-1. Use “Information overload is a huge problem” above two GIFs: overflowing checklists and a garden. Give each GIF one short caption and no individual heading.
-2. Group three examples under “Here's how the app works.” Lead with how Decay scales with note length, follow with the optional repair mini-game, and finish with the maintenance habit. Show plants yellowing gradually and returning to green one at a time.
+1. Use “But even small thoughts can pile up” above two GIFs: the scrolling notes list and the plant grid. Give each GIF one short caption and no individual heading.
+2. Group three examples under “Here's how the app works.” Lead with the optional repair mini-game, follow with how Decay scales with note length, and finish with the maintenance habit. Show plants yellowing gradually and returning to green one at a time.
 3. Close with “Could this be enough?” Ask how far a familiar layout and a small mini-game can take someone keeping track of dozens of things. Frame LivingNotes as an ongoing experiment and invite readers to try it for $10 and share what they think.
 
 Use two columns for the intro GIFs on desktop and stack each GIF with its caption on mobile. Center “Here's how the app works” above the three example rows in a separate section with a distinct background. Give each example its own subheading and short copy. On desktop, put the visual on the left and the description on the right in every example row. On mobile, stack each description above its visual.
@@ -56,9 +56,9 @@ The page may call the purchase a `$10 lifetime license` or `$10 permanent unlock
 
 Use this currently approved working thesis in the hero:
 
-> Gamified notes. $10 for life
+> A passing thought can go a long way.
 
-Ask whether a familiar layout and a small mini-game can help people keep track of dozens of things without needing a subscription. Follow with “We built LivingNotes to find out.”
+Explain that the mini-game gives people a reason to revisit notes and see which ideas fit together. Ask whether that could turn scattered thoughts into a body of work, then follow with “We built LivingNotes to find out.”
 
 This is the public direction being tested now, not a final or permanent slogan. Replace it only after Marco explicitly approves another public expression.
 
